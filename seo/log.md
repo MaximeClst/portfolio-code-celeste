@@ -56,3 +56,5 @@
 - 2026-11-27 — Daily : publié les offres (1 000 € / 169 €/mois × 12) dans le JSON-LD Service de /creation-site-web-artisan-reunion (`22a58bf`, Vercel réussi, vérifié en prod, axe 0). GSC (/u/2) 28 oct.–24 nov. : 7 clics / 98 imp., pos. 7,5. Indexation demandée : /politique-de-confidentialite (inconnue de Google) et page artisan (modifiée). Treize URL 200. Voir `reports/2026-11-27.md`.
 
 - 2026-11-28 — Daily : publié `8c7413c` (Vercel réussi, vérifié en prod) — premières images en `priority` (barre du haut + logos des fiches), méta /works 142 car., alts « Logo … », contraste des badges /works/* (axe 0). GSC (/u/2) 25 oct.–25 nov. : 7 clics / 117 imp., pos. 7,1. Indexation demandée pour /works. Treize URL 200. Voir `reports/2026-11-28.md`.
+
+- 2026-11-29 — Daily + Monthly partiel : publié `63afff3` (Vercel réussi, vérifié en prod) — titres /works en H2 et étude de cas SCMOI H3 → H2 (accueil, artisan), heading-level-skip résolu, axe 0. GSC (/u/2) 31 oct.–27 nov. : 6 clics / 103 imp., pos. 8,5. /politique-de-confidentialite indexée. Keyword map révisée. Treize URL 200. Voir `reports/2026-11-29.md`.

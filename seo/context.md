@@ -1,6 +1,6 @@
 # Code Céleste — SEO autopilot
 
-Initialisation : 2026-10-30 (Indian/Reunion). Dernière reconstruction de la carte : 2026-10-30. Dernière revue hebdomadaire effectuée le 2026-11-15 (première le 8). Prochain Weekly : 2026-11-22 ; Monthly : 2026-11-29.
+Initialisation : 2026-10-30 (Indian/Reunion). Dernière reconstruction de la carte : 2026-10-30 (révision partielle 2026-11-29). Dernière revue hebdomadaire effectuée le 2026-11-15 (première le 8). Prochain Weekly : 2026-11-22 ; Monthly : 2026-11-29.
 
 ## Cadre autorisé
 - Site : https://code-celeste.com ; origine confirmée par `site.config.ts` et crawl HTTP.

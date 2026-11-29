@@ -74,3 +74,10 @@
 2. /works : page_checks signale un saut de niveau de titre (heading-level-skip) — vérifier la hiérarchie H1 → H2 → H3 des cartes.
 3. Fiches /works/* minces (< 200 mots) — reste l'item « Pages de preuves », attend captures/faits confirmés par Maxime.
 4. Placeholder « [Activité de Severin Emmanuel] » toujours en production — attend Maxime. Monthly le 29.
+
+## Actualisation du 29 novembre
+1. ~~Heading-level-skip /works + artisan~~ — **fait le 29/11** (`63afff3`).
+2. **Weekly en retard** (dernier complet le 15/11) : 25 prompts IA, diff concurrents, /seo technical, /seo local, /seo geo — à faire au prochain run.
+3. **Monthly restant** : /seo audit, /seo cluster sur « création site web La Réunion », /seo sxo page artisan ; pas de nouvelle page sans accord de Maxime (décision du 3/11).
+4. /politique-de-confidentialite indexée le 29/11 — clos.
+5. Placeholder « [Activité de Severin Emmanuel] » toujours en production — attend Maxime. Fiches /works/* minces — attend captures/faits.
