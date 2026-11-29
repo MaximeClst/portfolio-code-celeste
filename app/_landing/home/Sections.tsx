@@ -6,11 +6,17 @@ import { sideProjects } from "./data";
 import { reviews } from "./offer";
 import { ScrollingTestimonials } from "@/components/ui/scrolling-testimonials";
 
-export function Eyebrow({ children }: { children: ReactNode }) {
+export function Eyebrow({
+  children,
+  as: Tag = "p",
+}: {
+  children: ReactNode;
+  as?: "p" | "h2";
+}) {
   return (
-    <p className="text-xs font-medium uppercase tracking-wider text-violet-300">
+    <Tag className="text-xs font-medium uppercase tracking-wider text-violet-300">
       {children}
-    </p>
+    </Tag>
   );
 }
 

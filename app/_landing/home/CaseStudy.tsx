@@ -18,9 +18,9 @@ export function CaseStudy() {
           <p className="text-xs font-medium uppercase tracking-wider text-violet-300">
             Étude de cas · SCMOI
           </p>
-          <h3 className="mt-3 text-2xl font-semibold tracking-tight">
+          <h2 className="mt-3 text-2xl font-semibold tracking-tight">
             +20 nouveaux clients en 3 mois pour un artisan clim
-          </h3>
+          </h2>
           <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
             Site mis en ligne en juin : services, réalisations, demande de devis
             en 2 clics et référencement local. Dès juillet, les nouveaux clients

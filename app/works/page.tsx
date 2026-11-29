@@ -31,7 +31,7 @@ export default function WorksPage() {
         </div>
 
         <section>
-          <Eyebrow>Sites web</Eyebrow>
+          <Eyebrow as="h2">Sites web</Eyebrow>
           <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {sites.map((s) => (
               <SiteCard key={s.title} site={s} />
@@ -40,7 +40,7 @@ export default function WorksPage() {
         </section>
 
         <section>
-          <Eyebrow>Applications mobiles</Eyebrow>
+          <Eyebrow as="h2">Applications mobiles</Eyebrow>
           <div className="mt-6 grid gap-4 sm:grid-cols-2">
             {apps.map((a) => (
               <AppCard key={a.title} app={a} />
