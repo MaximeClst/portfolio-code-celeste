@@ -14,6 +14,31 @@ const title = "Application mobile à La Réunion | Code Céleste";
 const description = "Développement d’applications iOS et Android à La Réunion avec Maxime. MVP dès 2 000 € ou application sur mesure : découvrez les projets et préparez votre devis.";
 const baseMetadata = pageMetadata(title, description, path);
 
+// Offres du JSON-LD : mêmes montants que l'encadré « MVP mobile » ci-dessous (à modifier ensemble).
+const mvpFrom = 2000;
+const mvpMaintenance = 120;
+const serviceOffers = [
+  {
+    "@type": "Offer",
+    name: "MVP mobile iOS et Android",
+    description: "Une première application fonctionnelle pour tester votre marché. Périmètre et calendrier cadrés au devis.",
+    priceCurrency: "EUR",
+    price: mvpFrom,
+    priceSpecification: { "@type": "PriceSpecification", minPrice: mvpFrom, priceCurrency: "EUR" },
+    availability: "https://schema.org/InStock",
+    url: `${SiteConfig.prodUrl}${path}`,
+  },
+  {
+    "@type": "Offer",
+    name: "Maintenance MVP",
+    priceCurrency: "EUR",
+    price: mvpMaintenance,
+    priceSpecification: { "@type": "UnitPriceSpecification", price: mvpMaintenance, priceCurrency: "EUR", unitCode: "MON" },
+    availability: "https://schema.org/InStock",
+    url: `${SiteConfig.prodUrl}${path}`,
+  },
+];
+
 export const metadata = {
   ...baseMetadata,
   openGraph: {
@@ -47,6 +72,7 @@ export default function MobilePage() {
         description,
         provider: { "@type": "Organization", "@id": `${SiteConfig.prodUrl}/#organization`, name: "Code Céleste", url: SiteConfig.prodUrl },
         areaServed: { "@type": "AdministrativeArea", name: "La Réunion" },
+        offers: serviceOffers,
       }).replace(/</g, "\\u003c") }} />
 
       <div className="relative mx-auto max-w-5xl space-y-20 px-4 py-12 sm:px-6 lg:py-16">
