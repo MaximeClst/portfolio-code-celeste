@@ -81,3 +81,10 @@
 3. **Monthly restant** : /seo audit, /seo cluster sur « création site web La Réunion », /seo sxo page artisan ; pas de nouvelle page sans accord de Maxime (décision du 3/11).
 4. /politique-de-confidentialite indexée le 29/11 — clos.
 5. Placeholder « [Activité de Severin Emmanuel] » toujours en production — attend Maxime. Fiches /works/* minces — attend captures/faits.
+
+## Actualisation du 30 novembre
+1. ~~Offres dans le JSON-LD de la page mobile~~ — **fait le 30/11** (`1969303`).
+2. **Weekly en retard** (dernier complet le 15/11) : 25 prompts IA, diff concurrents, /seo technical, /seo local, /seo geo — priorité du prochain run.
+3. Index : 7 indexées / 7 non indexées (2 détectées non indexées — probablement SPS/VELORUN, à confirmer par inspection).
+4. Idée suivante : JSON-LD sur /works (CollectionPage/ItemList des réalisations) — sans nouvelle page.
+5. Placeholder Severin Emmanuel et fiches /works/* minces — attendent Maxime.
