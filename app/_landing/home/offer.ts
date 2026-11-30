@@ -3,6 +3,8 @@
 
 export const RESPONSE_DELAY = "48 h";
 export const VAT_NOTICE = "TVA non applicable, art. 293 B du CGI";
+// Paiement échelonné et Zéro Avance : vente entre professionnels uniquement.
+export const B2B_NOTICE = "Offres réservées aux professionnels (SIRET demandé)";
 export const PROMISE = "Un site qui ramène des demandes de devis, en ligne en 7 jours.";
 export const RARITY =
   "Je travaille seul : je prends 5 nouveaux sites par mois maximum, dont 3 en Zéro Avance.";

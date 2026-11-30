@@ -20,6 +20,7 @@ import {
   useState,
 } from "react";
 import { GhlBooking } from "./GhlBooking";
+import { isValidSiret, normalizeSiret } from "@/lib/siret";
 
 type ProjectType =
   | "site-artisan"
@@ -47,6 +48,7 @@ type Contact = {
   email: string;
   phone: string;
   company: string;
+  siret: string;
   currentSite: string;
 };
 
@@ -71,6 +73,7 @@ const initialContact: Contact = {
   email: "",
   phone: "",
   company: "",
+  siret: "",
   currentSite: "",
 };
 
@@ -483,11 +486,17 @@ function StepContact({
 }) {
   const contact = form.contact;
   const [submitting, setSubmitting] = useState(false);
+  // Offres réservées aux professionnels : SIRET obligatoire, sauf pour une app
+  // ou un MVP (un porteur de projet n'a pas toujours encore d'entreprise).
+  const siretRequired = form.projectType !== "app-mobile" && form.projectType !== "mvp";
+  const siretFilled = contact.siret.trim() !== "";
+  const siretOk = siretFilled ? isValidSiret(contact.siret) : !siretRequired;
   const isValid =
     contact.fullName.trim() &&
     contact.email.trim() &&
     contact.phone.trim() &&
-    contact.company.trim();
+    contact.company.trim() &&
+    siretOk;
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -507,6 +516,7 @@ function StepContact({
           email: contact.email,
           phone: contact.phone,
           company: contact.company,
+          siret: siretFilled ? normalizeSiret(contact.siret) : undefined,
           currentSite: contact.currentSite,
           projectType: form.projectType,
           hasSite: form.hasSite,
@@ -564,6 +574,21 @@ function StepContact({
           placeholder="Couverture Dupont"
           className="sm:col-span-2"
         />
+        <div className="sm:col-span-2">
+          <Field
+            id="siret"
+            label={siretRequired ? "SIRET" : "SIRET (si vous avez déjà une entreprise)"}
+            required={siretRequired}
+            value={contact.siret}
+            onChange={(v) => onChange({ ...contact, siret: v })}
+            placeholder="123 456 789 00012"
+          />
+          <p className={cn("mt-1.5 text-xs", siretFilled && !isValidSiret(contact.siret) ? "text-red-400" : "text-muted-foreground")}>
+            {siretFilled && !isValidSiret(contact.siret)
+              ? "Le SIRET compte 14 chiffres."
+              : "Mes offres sont réservées aux professionnels."}
+          </p>
+        </div>
         <Field
           id="currentSite"
           label="Site actuel (optionnel)"

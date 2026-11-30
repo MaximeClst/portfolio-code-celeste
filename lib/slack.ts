@@ -26,6 +26,7 @@ export type ProspectNotification = {
   email: string;
   phone: string;
   company: string;
+  siret?: string;
   currentSite?: string;
   metier?: string;
   projet?: string;
@@ -45,6 +46,7 @@ export async function sendProspectNotification(p: ProspectNotification) {
     line("Email", p.email),
     line("Téléphone", p.phone),
     line("Entreprise", p.company),
+    line("SIRET", p.siret),
     line("Métier", p.metier),
     line("Type de projet", p.projet),
     line("Déjà un site", p.dejaSite),

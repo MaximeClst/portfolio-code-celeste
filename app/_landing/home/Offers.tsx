@@ -14,6 +14,7 @@ import {
   suivi,
   SUIVI_END,
   VAT_NOTICE,
+  B2B_NOTICE,
   type Formula,
 } from "./offer";
 import { Eyebrow } from "./Sections";
@@ -88,7 +89,7 @@ export function Formulas({
           <span className="size-1.5 shrink-0 rounded-full bg-brand" aria-hidden />
           {RARITY}
         </p>
-        <p>{VAT_NOTICE}</p>
+        <p>{VAT_NOTICE} · {B2B_NOTICE}</p>
       </div>
       {servicePageLink && (
         <p className="mt-4 text-sm text-muted-foreground">

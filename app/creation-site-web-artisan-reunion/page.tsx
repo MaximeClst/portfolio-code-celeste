@@ -7,7 +7,7 @@ import { PageTopBar } from "../_landing/home/ContactCTA";
 import { sites } from "../_landing/home/data";
 import { SiteCard } from "../_landing/home/Realisations";
 import { Formulas, Guarantees, Suivi } from "../_landing/home/Offers";
-import { formulas, NOT_INCLUDED, PRICING_SUMMARY, RESPONSE_DELAY, VAT_NOTICE } from "../_landing/home/offer";
+import { B2B_NOTICE, formulas, NOT_INCLUDED, PRICING_SUMMARY, RESPONSE_DELAY, VAT_NOTICE } from "../_landing/home/offer";
 import { Eyebrow, HomeFooter, Reviews } from "../_landing/home/Sections";
 import { QuoteButton } from "./QuoteButton";
 
@@ -53,7 +53,7 @@ const checklist = [
 
 const faq = [
   { q: "Un site remplace-t-il ma page Facebook ?", a: "Les deux peuvent se compléter. Votre site rassemble vos prestations, vos réalisations et vos coordonnées à une adresse que vous pouvez partager sur vos réseaux sociaux, vos cartes et vos devis." },
-  { q: "Quel budget prévoir ?", a: `${PRICING_SUMMARY} ${NOT_INCLUDED} ${VAT_NOTICE}.` },
+  { q: "Quel budget prévoir ?", a: `${PRICING_SUMMARY} ${NOT_INCLUDED} ${VAT_NOTICE}. ${B2B_NOTICE}.` },
   { q: "Mon site sera-t-il premier sur Google ?", a: "Aucune position n’est garantie. Un contenu précis sur votre métier, des réalisations réelles et une zone d’intervention claire donnent des informations utiles aux visiteurs. Le référencement se suit après publication, notamment avec Google Search Console." },
   { q: "Par où commencer ?", a: "Ouvrez l’estimation ci-dessous, indiquez votre activité et votre objectif. Le parcours permet de préparer votre demande puis d’échanger sur le projet, avant de fixer son périmètre." },
 ];
@@ -115,7 +115,7 @@ export default function ArtisanPage() {
               <li className="flex gap-2"><Check aria-hidden className="mt-0.5 size-4 shrink-0 text-violet-300" />Réponse sous {RESPONSE_DELAY}</li>
             </ul>
             <a href="#offres" className="mt-5 inline-block text-sm text-violet-300 hover:text-foreground">Voir le détail des formules</a>
-            <p className="mt-3 text-xs text-muted-foreground">{VAT_NOTICE}</p>
+            <p className="mt-3 text-xs text-muted-foreground">{VAT_NOTICE} · {B2B_NOTICE}</p>
           </aside>
         </section>
 

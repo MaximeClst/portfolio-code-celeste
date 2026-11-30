@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { readCookie, sendCapiEvent } from "@/lib/meta-capi";
 import { sendProspectNotification } from "@/lib/slack";
+import { isValidSiret, normalizeSiret } from "@/lib/siret";
 
 const GHL_BASE = "https://services.leadconnectorhq.com";
 const GHL_VERSION = "2021-07-28";
@@ -58,6 +59,7 @@ type LeadBody = {
   phone?: unknown;
   company?: unknown;
   currentSite?: unknown;
+  siret?: unknown;
   projectType?: unknown;
   hasSite?: unknown;
   goal?: unknown;
@@ -110,6 +112,12 @@ export async function POST(request: Request) {
   const phone = str(body.phone);
   const company = str(body.company);
   const currentSite = str(body.currentSite);
+  // SIRET facultatif côté serveur (non demandé pour une app ou un MVP) ; s'il est
+  // fourni, il doit compter 14 chiffres.
+  const siret = normalizeSiret(str(body.siret));
+  if (siret && !isValidSiret(siret)) {
+    return NextResponse.json({ error: "SIRET invalide" }, { status: 400 });
+  }
   const fullName = [firstName, lastName].filter(Boolean).join(" ");
 
   // lastName optionnel : le champ nom du funnel est unifié (« Nom complet »), le
@@ -194,6 +202,7 @@ export async function POST(request: Request) {
       `Objectif principal : ${goalLabel ?? "—"}`,
       `Problématique : ${pain ? PAIN_LABELS[pain] : "—"}`,
       `Site actuel : ${currentSite || "—"}`,
+      `SIRET : ${siret || "—"}`,
     ]
       .filter(Boolean)
       .join("\n");
@@ -231,6 +240,7 @@ export async function POST(request: Request) {
     phone,
     company,
     currentSite: currentSite || undefined,
+    siret: siret || undefined,
     metier: metier || undefined,
     projet: projectLabel,
     dejaSite: hasSite ? HAS_SITE_LABELS[hasSite] : undefined,

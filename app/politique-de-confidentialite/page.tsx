@@ -34,7 +34,7 @@ export default function PolitiqueConfidentialitePage() {
         <LegalList>
           <li>
             <strong className="text-foreground">Formulaire d’estimation et de devis</strong> :
-            nom, e-mail, téléphone, entreprise ou projet, site actuel
+            nom, e-mail, téléphone, entreprise ou projet, numéro SIRET, site actuel
             (facultatif) et vos réponses sur votre projet (type de projet,
             existence d’un site, objectif, problématique, métier selon le
             parcours).

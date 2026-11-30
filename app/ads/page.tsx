@@ -12,10 +12,12 @@ import {
   suivi,
   SUIVI_END,
   VAT_NOTICE,
+  B2B_NOTICE,
 } from "@/app/_landing/home/offer";
 import { Reviews } from "@/app/_landing/home/Sections";
 import { MetaPixel, newEventId, trackMeta } from "@/components/meta-pixel";
 import { hasAdsConsent } from "@/lib/consent";
+import { isValidSiret, normalizeSiret } from "@/lib/siret";
 
 // Correspondance des réponses du funnel /ads vers les clés attendues par /api/lead.
 const ADS_HAS_SITE: Record<string, "oui" | "non"> = {
@@ -261,6 +263,7 @@ type ContactData = {
   email: string;
   telephone: string;
   entreprise: string;
+  siret: string;
   site: string;
 };
 
@@ -343,7 +346,7 @@ const faqs = [
   },
   {
     q: "Combien ça coûte ?",
-    a: `${PRICING_SUMMARY} Dans les deux cas, la maquette de votre page d'accueil est offerte. ${VAT_NOTICE}.`,
+    a: `${PRICING_SUMMARY} Dans les deux cas, la maquette de votre page d'accueil est offerte. ${VAT_NOTICE}. ${B2B_NOTICE}.`,
   },
   {
     q: "Et si mon site ne m'apporte aucune demande ?",
@@ -449,6 +452,7 @@ export default function CodeCelesteLanding() {
     email: "",
     telephone: "",
     entreprise: "",
+    siret: "",
     site: "",
   });
   const [sending, setSending] = useState(false);
@@ -467,7 +471,8 @@ export default function CodeCelesteLanding() {
     !contactData.nomComplet.trim() ||
     !emailValid ||
     !contactData.telephone.trim() ||
-    !contactData.entreprise.trim();
+    !contactData.entreprise.trim() ||
+    !isValidSiret(contactData.siret);
 
   // Envoi du lead à GHL au passage de l'étape coordonnées (avant la prise de RDV),
   // pour ne pas perdre le prospect s'il ne réserve pas de créneau.
@@ -491,6 +496,7 @@ export default function CodeCelesteLanding() {
           email: contactData.email,
           phone: contactData.telephone,
           company: contactData.entreprise,
+          siret: normalizeSiret(contactData.siret),
           currentSite: contactData.site,
           projectType: "site-artisan",
           hasSite: ADS_HAS_SITE[formData.site_existant] ?? null,
@@ -756,6 +762,12 @@ export default function CodeCelesteLanding() {
                             key: "entreprise",
                             label: "Entreprise *",
                             ph: "Couverture Dupont",
+                            t: "text",
+                          },
+                          {
+                            key: "siret",
+                            label: "SIRET * (offre réservée aux professionnels)",
+                            ph: "123 456 789 00012",
                             t: "text",
                           },
                           {
