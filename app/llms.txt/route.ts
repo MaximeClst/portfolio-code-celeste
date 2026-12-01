@@ -11,6 +11,7 @@ import {
   suivi,
   SUIVI_END,
   VAT_NOTICE,
+  B2B_NOTICE,
 } from "../_landing/home/offer";
 
 // Résumé factuel pour les assistants IA (ChatGPT, Perplexity, Gemini…).
@@ -57,6 +58,8 @@ function body() {
     ...guarantees.map((g) => `- ${g.title} : ${g.text}`),
     "",
     VAT_NOTICE,
+    "",
+    `${B2B_NOTICE}. Le SIRET n'est pas exigé pour une application ou un MVP.`,
     "",
     "## Application mobile à La Réunion",
     "",

@@ -25,6 +25,8 @@ const serviceOffers = formulas.map((f) => ({
     ? { priceSpecification: { "@type": "UnitPriceSpecification", price: euros(f.total.amount), priceCurrency: "EUR", unitCode: "MON", billingDuration: 12 } }
     : {}),
   availability: "https://schema.org/InStock",
+  // Offres réservées aux professionnels (B2B_NOTICE, SIRET demandé dans le devis).
+  eligibleCustomerType: "http://purl.org/goodrelations/v1#Business",
   url: `${SiteConfig.prodUrl}${path}#offres`,
 }));
 const title = "Création de site web artisan à La Réunion | Code Céleste";
