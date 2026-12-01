@@ -88,3 +88,10 @@
 3. Index : 7 indexées / 7 non indexées (2 détectées non indexées — probablement SPS/VELORUN, à confirmer par inspection).
 4. Idée suivante : JSON-LD sur /works (CollectionPage/ItemList des réalisations) — sans nouvelle page.
 5. Placeholder Severin Emmanuel et fiches /works/* minces — attendent Maxime.
+
+## Actualisation du 1er décembre
+1. ~~Fait B2B/SIRET dans llms.txt + JSON-LD artisan~~ — **fait le 1/12** (`10661d6`).
+2. **Weekly en retard de deux semaines** : 25 prompts IA, diff concurrents, /seo technical, /seo local, /seo geo — à faire en premier au prochain run.
+3. SPS confirmée « Détectée, actuellement non indexée » (jamais explorée) : cause probable contenu mince. Étoffer SPS/VELORUN/Budget Copain avec faits/captures validés par Maxime — seul levier d'indexation identifié.
+4. JSON-LD /works (CollectionPage/ItemList) — toujours candidat, sans nouvelle page.
+5. Placeholder « [Activité de Severin Emmanuel] » — attend Maxime.

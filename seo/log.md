@@ -60,3 +60,5 @@
 - 2026-11-29 — Daily + Monthly partiel : publié `63afff3` (Vercel réussi, vérifié en prod) — titres /works en H2 et étude de cas SCMOI H3 → H2 (accueil, artisan), heading-level-skip résolu, axe 0. GSC (/u/2) 31 oct.–27 nov. : 6 clics / 103 imp., pos. 8,5. /politique-de-confidentialite indexée. Keyword map révisée. Treize URL 200. Voir `reports/2026-11-29.md`.
 
 - 2026-11-30 — Daily : publié `1969303` (Vercel réussi, vérifié en prod) — offres MVP 2 000 € (min.) et maintenance 120 €/mois dans le JSON-LD Service de /application-mobile-reunion, axe 0. GSC (/u/2) 1–28 nov. : 6 clics / 99 imp., pos. 7,2 ; 7 pages indexées (+1). Indexation demandée pour la page mobile. Treize URL 200. Voir `reports/2026-11-30.md`.
+
+- 2026-12-01 — Daily : publié `10661d6` (Vercel réussi, vérifié en prod) — fait « offres réservées aux professionnels (SIRET) » du commit `a8ce683` ajouté à /llms.txt et en `eligibleCustomerType` Business dans le JSON-LD de la page artisan, axe 0. GSC (/u/2) 2–29 nov. : 5 clics / 99 imp., pos. 7,4 ; 7 indexées. Réindexation demandée pour la page artisan ; SPS détectée non indexée (contenu mince). Treize URL 200. Voir `reports/2026-12-01.md`.
