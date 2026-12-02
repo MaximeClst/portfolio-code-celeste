@@ -1,10 +1,48 @@
 import { pageMetadata } from "@/lib/seo";
+import { SiteConfig } from "@/site.config";
 import { ContactCTA, PageTopBar } from "../_landing/home/ContactCTA";
 import { apps, sites } from "../_landing/home/data";
 import { AppCard, SiteCard } from "../_landing/home/Realisations";
 import { Eyebrow, HomeFooter, SideProjects } from "../_landing/home/Sections";
 
 export const metadata = pageMetadata("Réalisations web et mobiles | Code Céleste, La Réunion", "Sites web et applications mobiles réalisés à La Réunion par Code Céleste : SCMOI, L2KJ Services, O'Milles Déco, Smart Power System, Z'Happyro…", "/works");
+
+const worksUrl = `${SiteConfig.prodUrl}/works`;
+const creator = { "@type": "Organization", "@id": `${SiteConfig.prodUrl}/#organization`, name: "Code Céleste" };
+
+// Liste des réalisations en données structurées, depuis la même source que la page.
+const worksJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "@id": `${worksUrl}#page`,
+  url: worksUrl,
+  name: "Réalisations web et mobiles de Code Céleste",
+  inLanguage: "fr-FR",
+  isPartOf: { "@type": "WebSite", url: SiteConfig.prodUrl, name: "Code Céleste" },
+  about: { "@type": "Place", name: "La Réunion" },
+  mainEntity: {
+    "@type": "ItemList",
+    numberOfItems: sites.length + apps.length,
+    itemListElement: [
+      ...sites.map((s) => ({
+        "@type": "WebSite",
+        name: s.title,
+        description: s.activity,
+        url: s.url,
+        ...(s.caseStudy ? { subjectOf: { "@type": "WebPage", url: `${SiteConfig.prodUrl}${s.caseStudy}` } } : {}),
+        creator,
+      })),
+      ...apps.map((a) => ({
+        "@type": "MobileApplication",
+        name: a.title,
+        description: a.description,
+        url: a.url,
+        operatingSystem: a.stores.includes("Google Play") ? "iOS, Android" : "iOS",
+        creator,
+      })),
+    ].map((item, i) => ({ "@type": "ListItem", position: i + 1, item })),
+  },
+};
 
 export default function WorksPage() {
   return (
@@ -15,6 +53,7 @@ export default function WorksPage() {
       />
 
       <PageTopBar />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(worksJsonLd).replace(/</g, "\\u003c") }} />
 
       <div className="relative mx-auto max-w-5xl space-y-20 px-4 py-12 sm:px-6 lg:py-16">
         <div>
