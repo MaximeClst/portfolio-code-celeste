@@ -1,0 +1,23 @@
+[
+  {
+    "url": "https://www.webananas.re/page-sitemap.xml",
+    "added": [],
+    "removed": [],
+    "lastmod_changed": []
+  },
+  {
+    "url": "https://www.webananas.re/post-sitemap.xml",
+    "added": [
+      "https://www.webananas.re/propriete-site-internet/",
+      "https://www.webananas.re/site-internet-ia-ou-agence-web/"
+    ],
+    "removed": [],
+    "lastmod_changed": []
+  },
+  {
+    "url": "https://www.webananas.re/realisation-sitemap.xml",
+    "added": [],
+    "removed": [],
+    "lastmod_changed": []
+  }
+]

@@ -95,3 +95,10 @@
 3. SPS confirmée « Détectée, actuellement non indexée » (jamais explorée) : cause probable contenu mince. Étoffer SPS/VELORUN/Budget Copain avec faits/captures validés par Maxime — seul levier d'indexation identifié.
 4. JSON-LD /works (CollectionPage/ItemList) — toujours candidat, sans nouvelle page.
 5. Placeholder « [Activité de Severin Emmanuel] » — attend Maxime.
+
+## Actualisation du 2 décembre
+1. ~~JSON-LD /works (CollectionPage/ItemList)~~ — **fait le 2/12** (`9e06c8d`).
+2. **Propriété du site (offre Site Péi Zéro Avance)** : WEBANANAS publie « propriété site internet ». Si Maxime confirme à qui appartiennent site et domaine (pendant et après les 12 mois), l'écrire en clair sur la page artisan + llms.txt + FAQ — requête d'acheteur, citable par les IA.
+3. VELORUN « Google ne reconnaît pas cette URL », SPS détectée non indexée : étoffer avec faits/captures de Maxime (seul levier).
+4. Weekly restant : 25 prompts IA (outil de suivi IA à connecter), /seo technical/local/geo. Monthly restant : audit, cluster, sxo.
+5. Placeholder « [Activité de Severin Emmanuel] » — attend Maxime.
