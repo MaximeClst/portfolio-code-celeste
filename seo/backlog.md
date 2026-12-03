@@ -102,3 +102,11 @@
 3. VELORUN « Google ne reconnaît pas cette URL », SPS détectée non indexée : étoffer avec faits/captures de Maxime (seul levier).
 4. Weekly restant : 25 prompts IA (outil de suivi IA à connecter), /seo technical/local/geo. Monthly restant : audit, cluster, sxo.
 5. Placeholder « [Activité de Severin Emmanuel] » — attend Maxime.
+
+## Actualisation du 3 décembre
+1. ~~JSON-LD fil d'Ariane + étude de cas sur /works/*~~ — **fait le 3/12** (`80ba206`).
+2. SPS/VELORUN : indexation demandée le 3/12 — ne pas redemander avant le 10/12. Le vrai levier reste le contenu (faits/captures de Maxime).
+3. Propriété du site (offre Site Péi Zéro Avance) — attend la confirmation de Maxime.
+4. Weekly restant : /seo technical, /seo local, /seo geo, 25 prompts IA (outil de suivi IA non connecté). Monthly restant : audit, cluster, sxo.
+5. Idée suivante sans nouvelle page : `subjectOf` vers /works/budget-copain dans l'ItemList de /works (Budget Copain est un side project, pas dans `apps`) ; fil d'Ariane visible sur les fiches.
+6. Placeholder « [Activité de Severin Emmanuel] » — attend Maxime.
