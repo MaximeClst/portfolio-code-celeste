@@ -1,3 +1,4 @@
+import { caseStudyJsonLd, jsonLdString } from "@/lib/case-study-jsonld";
 import { pageMetadata } from "@/lib/seo";
 import { buttonVariants } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
@@ -19,6 +20,7 @@ export default function BudgetCopainPage() {
 
       <div className="relative z-10">
         <Header />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(caseStudyJsonLd("/works/budget-copain", "Budget Copain", "Application Budget Copain | Réalisation Code Céleste")) }} />
 
         <section className="container mx-auto px-4 py-24">
           <div className="mb-8">
