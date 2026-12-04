@@ -1,8 +1,9 @@
+import { CaseStudyBreadcrumb, CaseStudyServiceLink } from "@/components/case-study-breadcrumb";
 import { caseStudyJsonLd, jsonLdString } from "@/lib/case-study-jsonld";
 import { pageMetadata } from "@/lib/seo";
 import { buttonVariants } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
-import { ArrowLeft, ExternalLink } from "lucide-react";
+import { ExternalLink } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { Footer } from "../../_landing/Footer";
@@ -23,12 +24,7 @@ export default function VeloRunFestivalPage() {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(caseStudyJsonLd("/works/velorun-festival", "VELORUN Festival", "Site VELORUN Festival | Réalisation Code Céleste")) }} />
 
         <section className="container mx-auto px-4 py-24">
-          <div className="mb-8">
-            <Link href="/works" className={buttonVariants({ variant: "ghost", size: "sm" }) + " gap-2"}>
-              <ArrowLeft className="size-4" />
-              Retour aux projets
-            </Link>
-          </div>
+          <CaseStudyBreadcrumb projectTitle="VELORUN Festival" />
 
           <div className="max-w-4xl mx-auto">
             <div className="text-center mb-12">
@@ -123,6 +119,7 @@ export default function VeloRunFestivalPage() {
               </Card>
             </div>
           </div>
+          <CaseStudyServiceLink kind="site" />
         </section>
 
         <Footer />

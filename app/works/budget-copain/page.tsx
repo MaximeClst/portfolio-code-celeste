@@ -1,8 +1,9 @@
+import { CaseStudyBreadcrumb, CaseStudyServiceLink } from "@/components/case-study-breadcrumb";
 import { caseStudyJsonLd, jsonLdString } from "@/lib/case-study-jsonld";
 import { pageMetadata } from "@/lib/seo";
 import { buttonVariants } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
-import { ArrowLeft, ExternalLink, Smartphone } from "lucide-react";
+import { ExternalLink, Smartphone } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { Footer } from "../../_landing/Footer";
@@ -23,17 +24,7 @@ export default function BudgetCopainPage() {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(caseStudyJsonLd("/works/budget-copain", "Budget Copain", "Application Budget Copain | Réalisation Code Céleste")) }} />
 
         <section className="container mx-auto px-4 py-24">
-          <div className="mb-8">
-            <Link
-              href="/works"
-              className={
-                buttonVariants({ variant: "ghost", size: "sm" }) + " gap-2"
-              }
-            >
-              <ArrowLeft className="size-4" />
-              Retour aux projets
-            </Link>
-          </div>
+          <CaseStudyBreadcrumb projectTitle="Budget Copain" />
 
           <div className="max-w-4xl mx-auto">
             <div className="text-center mb-12">
@@ -142,6 +133,7 @@ export default function BudgetCopainPage() {
               </Card>
             </div>
           </div>
+          <CaseStudyServiceLink kind="app" />
         </section>
 
         <Footer />
