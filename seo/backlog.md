@@ -110,3 +110,12 @@
 4. Weekly restant : /seo technical, /seo local, /seo geo, 25 prompts IA (outil de suivi IA non connecté). Monthly restant : audit, cluster, sxo.
 5. Idée suivante sans nouvelle page : `subjectOf` vers /works/budget-copain dans l'ItemList de /works (Budget Copain est un side project, pas dans `apps`) ; fil d'Ariane visible sur les fiches.
 6. Placeholder « [Activité de Severin Emmanuel] » — attend Maxime.
+
+## Actualisation du 4 décembre
+1. ~~Fil d'Ariane visible + lien service sur /works/*~~ — **fait le 4/12** (`9bed37c`).
+2. **JSON-LD local** : Organization → ProfessionalService avec `address`/`telephone`/`logo` (données déjà publiques sur /mentions-legales) — **attend l'accord de Maxime** (adresse de domicile ?). Sinon `areaServed` La Réunion + `logo` seulement (faisable sans accord).
+3. **Marque** : unifier « Code Celeste » / « Code Céleste » dans JSON-LD, footer, titles — attend l'orthographe officielle de Maxime.
+4. H1 accueil « Maxime Céleste » sans mot-clé : proposer à Maxime (texte visible du hero, ne pas modifier sans accord).
+5. Bas : alt descriptif sur la capture centrale zhappyro/pitona (`Realisations.tsx:116,131`) ; og:image par page service ; en-têtes de sécurité dans `next.config.ts`.
+6. SPS/VELORUN : pas de nouvelle demande d'indexation avant le 10/12. Weekly restant : 25 prompts IA, diff concurrents. Monthly restant : audit, cluster, sxo.
+7. Placeholder « [Activité de Severin Emmanuel] » — attend Maxime.
