@@ -119,3 +119,9 @@
 5. Bas : alt descriptif sur la capture centrale zhappyro/pitona (`Realisations.tsx:116,131`) ; og:image par page service ; en-têtes de sécurité dans `next.config.ts`.
 6. SPS/VELORUN : pas de nouvelle demande d'indexation avant le 10/12. Weekly restant : 25 prompts IA, diff concurrents. Monthly restant : audit, cluster, sxo.
 7. Placeholder « [Activité de Severin Emmanuel] » — attend Maxime.
+
+## Actualisation du 5 décembre
+1. ~~`logo` + `legalName` + `founder` dans l'Organization~~ — **fait le 5/12** (`b064643`). `areaServed` était déjà présent. Adresse/téléphone (ProfessionalService) attendent toujours l'accord de Maxime.
+2. **« application mobile la réunion »** : 2 imp., position 31,5 (28 j). Page cible /application-mobile-reunion. Prochain levier sans nouvelle page : vérifier que la requête exacte figure dans title/H1/premier paragraphe et ajouter un lien interne à ancre exacte depuis l'accueil — vérifier le texte visible avec Maxime si modification du hero.
+3. Bas : alt descriptif capture centrale zhappyro/pitona (`Realisations.tsx:116,131`) ; og:image par page service ; en-têtes de sécurité.
+4. Marque, H1 accueil, Severin Emmanuel, fiches /works/* minces — attendent Maxime. SPS/VELORUN : pas de demande avant le 10/12. Weekly suivant le 11/12.
