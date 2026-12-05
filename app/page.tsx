@@ -26,7 +26,21 @@ export default function Home() {
           "@type": "Organization",
           "@id": `${SiteConfig.prodUrl}/#organization`,
           name: SiteConfig.title,
+          // Raison sociale et fondateur : faits publiés sur /mentions-legales.
+          legalName: "Maxime Céleste EI",
           url: SiteConfig.prodUrl,
+          logo: {
+            "@type": "ImageObject",
+            url: `${SiteConfig.prodUrl}/social/code-celeste-logo-v2.png`,
+            width: 512,
+            height: 512,
+          },
+          founder: {
+            "@type": "Person",
+            name: "Maxime Céleste",
+            image: `${SiteConfig.prodUrl}/maxime-celeste.webp`,
+            sameAs: ["https://x.com/maxime_clst", "https://www.linkedin.com/in/code-celeste/"],
+          },
           description: SiteConfig.description,
           email: SiteConfig.email.contact,
           areaServed: { "@type": "AdministrativeArea", name: "La Réunion" },
