@@ -63,7 +63,7 @@ export function Formulas({
   id?: string;
   /** Remplace l'ouverture de la modale de devis (ex. tunnel /ads) */
   onChoose?: () => void;
-  /** Lien vers la page de service artisan (SEO), affiché sur la home */
+  /** Liens vers les pages de service artisan et application mobile (SEO), affichés sur la home */
   servicePageLink?: boolean;
 }) {
   return (
@@ -96,10 +96,19 @@ export function Formulas({
           Vous êtes artisan à La Réunion ?{" "}
           <Link
             href="/creation-site-web-artisan-reunion"
-            className="text-violet-300 underline-offset-4 hover:underline"
+            className="text-violet-300 underline underline-offset-4 hover:text-foreground"
           >
             Voir le détail de l&apos;offre site vitrine
           </Link>
+          <span className="mt-2 block">
+            Vous avez plutôt un projet d&apos;app iOS ou Android ?{" "}
+            <Link
+              href="/application-mobile-reunion"
+              className="text-violet-300 underline underline-offset-4 hover:text-foreground"
+            >
+              Créer une application mobile à La Réunion
+            </Link>
+          </span>
         </p>
       )}
     </section>

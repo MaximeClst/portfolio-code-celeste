@@ -166,8 +166,7 @@ export const reviews: Review[] = [
     quote:
       "Nous sommes très satisfaits de la prestation de la société CODE CELESTE qui s'est montrée très professionnelle et réactive et nous a accompagnés avec efficacité ! Nous recommandons les yeux fermés",
     name: "Severin Emmanuel",
-    // PLACEHOLDER : activité non fournie.
-    company: "[Activité de Severin Emmanuel]",
+    company: "Entrepreneur tous corps d'état",
   },
   {
     quote:

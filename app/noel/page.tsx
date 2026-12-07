@@ -1,11 +1,7 @@
 import { pageMetadata } from "@/lib/seo";
-import { ArrowUpRight } from "lucide-react";
 import { Fragment, ReactNode } from "react";
 import { PageTopBar } from "../_landing/home/ContactCTA";
 import { HomeFooter } from "../_landing/home/Sections";
-
-// À remplacer par le lien direct du Reel une fois publié.
-const INSTAGRAM_URL = "https://www.instagram.com/code_celeste/";
 
 export const metadata = pageMetadata(
   "Règlement du concours de Noël | Code Celeste",
@@ -228,7 +224,7 @@ function withMailto(text: string): ReactNode {
       <a
         key={i}
         href={`mailto:${part}`}
-        className="text-violet-300 underline-offset-4 hover:underline"
+        className="text-violet-300 underline underline-offset-4 hover:text-foreground"
       >
         {part}
       </a>
@@ -267,24 +263,12 @@ export default function NoelPage() {
       <PageTopBar />
 
       <div className="relative mx-auto max-w-[37rem] space-y-12 px-4 py-10 sm:px-6 lg:py-16">
-        <section className="rounded-3xl border border-brand/40 bg-gradient-to-br from-brand/25 via-card to-card p-6 sm:p-8">
-          <p className="text-xl font-semibold tracking-tight text-balance sm:text-2xl">
-            Concours de Noël — Offre un site web à un pro du 974
+        <section className="rounded-2xl border border-border bg-card p-5 sm:p-6">
+          <p className="font-semibold">Inscriptions closes</p>
+          <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+            Les nominations sont terminées depuis le 6 décembre 2026. Le gagnant
+            sera annoncé le 15 décembre sur le compte Instagram @code_celeste.
           </p>
-          <p className="mt-3 leading-relaxed text-foreground/85">
-            Nomme en commentaire un artisan, un créateur ou un petit entrepreneur
-            de La Réunion qui mérite un coup de pouce. Nominations jusqu&apos;au
-            6 décembre 2026, gagnant annoncé le 15 décembre.
-          </p>
-          <a
-            href={INSTAGRAM_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-6 inline-flex h-11 w-full items-center justify-center gap-2 rounded-xl bg-brand px-5 text-sm font-medium text-white transition-colors hover:bg-brand/90 sm:w-auto"
-          >
-            Participer sur Instagram
-            <ArrowUpRight className="size-4" aria-hidden />
-          </a>
         </section>
 
         <article className="text-[15px] leading-relaxed text-foreground/85 sm:text-base">

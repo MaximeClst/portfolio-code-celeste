@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ArrowUpRight, Check } from "lucide-react";
+import { jsonLdString, serviceBreadcrumbJsonLd } from "@/lib/case-study-jsonld";
 import { pageMetadata } from "@/lib/seo";
 import { SiteConfig } from "@/site.config";
 import { CaseStudy } from "../_landing/home/CaseStudy";
@@ -79,6 +80,7 @@ export default function ArtisanPage() {
         areaServed: { "@type": "AdministrativeArea", name: "La Réunion" },
         offers: serviceOffers,
       }).replace(/</g, "\\u003c") }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(serviceBreadcrumbJsonLd(path, "Sites pour artisans")) }} />
 
       <div className="relative mx-auto max-w-5xl space-y-20 px-4 py-12 sm:px-6 lg:py-16">
         <section className="grid items-start gap-10 lg:grid-cols-[minmax(0,1.45fr)_minmax(0,1fr)] lg:gap-14">

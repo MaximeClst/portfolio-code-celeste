@@ -1,4 +1,5 @@
 import { SiteConfig } from "@/site.config";
+import { apps } from "../_landing/home/data";
 import {
   formulas,
   guarantees,
@@ -65,6 +66,7 @@ function body() {
     "",
     "- MVP iOS et Android : à partir de 2 000 €, maintenance 120 €/mois.",
     "- Application complète : sur devis.",
+    ...apps.map((a) => `- App cliente publiée : ${a.title} (${a.description}), ${a.stores} : ${a.url}`),
     "",
     "## Pages principales",
     "",

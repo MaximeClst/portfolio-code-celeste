@@ -55,3 +55,17 @@ export function caseStudyJsonLd(path: string, projectTitle: string, pageName: st
 export function jsonLdString(data: unknown) {
   return JSON.stringify(data).replace(/</g, "\\u003c");
 }
+
+// Fil d'Ariane des pages de service : reprend le fil visible « Accueil / <page> ».
+export function serviceBreadcrumbJsonLd(path: string, name: string) {
+  const pageUrl = `${SiteConfig.prodUrl}${path}`;
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "@id": `${pageUrl}#breadcrumb`,
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Accueil", item: SiteConfig.prodUrl },
+      { "@type": "ListItem", position: 2, name, item: pageUrl },
+    ],
+  };
+}
