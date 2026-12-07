@@ -125,3 +125,10 @@
 2. **« application mobile la réunion »** : 2 imp., position 31,5 (28 j). Page cible /application-mobile-reunion. Prochain levier sans nouvelle page : vérifier que la requête exacte figure dans title/H1/premier paragraphe et ajouter un lien interne à ancre exacte depuis l'accueil — vérifier le texte visible avec Maxime si modification du hero.
 3. Bas : alt descriptif capture centrale zhappyro/pitona (`Realisations.tsx:116,131`) ; og:image par page service ; en-têtes de sécurité.
 4. Marque, H1 accueil, Severin Emmanuel, fiches /works/* minces — attendent Maxime. SPS/VELORUN : pas de demande avant le 10/12. Weekly suivant le 11/12.
+
+## Actualisation du 7 décembre
+1. ~~Lien accueil → page mobile, BreadcrumbList des pages service, apps clientes dans llms.txt~~ — **fait le 7/12** (`410a426`). Suivre « application mobile la réunion » (pos. 31,5 avant publication). Accueil, artisan, mobile : pas de nouvelle demande d'indexation avant le 14/12 sans modification.
+2. ~~Placeholder Severin Emmanuel~~ — **fait le 7/12** : « Entrepreneur tous corps d'état » (fourni par Maxime).
+3. /noel : bandeau remplacé par « Inscriptions closes », règlement conservé à la demande de Maxime (choix de 3 finalistes, vidéo du gagnant le 15/12). Après le 15/12 : lui demander le texte final, puis noindex ou conservation.
+4. Les neuf URL du sitemap sont indexées (rapport GSC du 4/12), SPS et VELORUN compris.
+5. Marque, H1 accueil, adresse/téléphone du balisage — attendent Maxime. Weekly suivant le 11/12.
