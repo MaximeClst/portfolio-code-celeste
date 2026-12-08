@@ -52,6 +52,31 @@ export function caseStudyJsonLd(path: string, projectTitle: string, pageName: st
   };
 }
 
+// Apps clientes affichées sur la page service mobile, depuis data.ts.
+export function clientAppsJsonLd(path: string) {
+  const pageUrl = `${SiteConfig.prodUrl}${path}`;
+  return {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "@id": `${pageUrl}#apps`,
+    name: "Applications mobiles clientes publiées par Code Céleste",
+    numberOfItems: apps.length,
+    itemListElement: apps.map((a, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      item: {
+        "@type": "MobileApplication",
+        name: a.title,
+        description: a.description,
+        url: a.url,
+        image: a.screens.map((s) => `${SiteConfig.prodUrl}${s.src}`),
+        operatingSystem: a.stores.includes("Google Play") ? "iOS, Android" : "iOS",
+        creator: { "@type": "Organization", "@id": `${SiteConfig.prodUrl}/#organization`, name: "Code Céleste" },
+      },
+    })),
+  };
+}
+
 export function jsonLdString(data: unknown) {
   return JSON.stringify(data).replace(/</g, "\\u003c");
 }

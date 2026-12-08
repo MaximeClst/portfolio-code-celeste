@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight, Check } from "lucide-react";
-import { jsonLdString, serviceBreadcrumbJsonLd } from "@/lib/case-study-jsonld";
+import { clientAppsJsonLd, jsonLdString, serviceBreadcrumbJsonLd } from "@/lib/case-study-jsonld";
 import { pageMetadata } from "@/lib/seo";
 import { SiteConfig } from "@/site.config";
 import { PageTopBar } from "../_landing/home/ContactCTA";
@@ -76,6 +76,7 @@ export default function MobilePage() {
         offers: serviceOffers,
       }).replace(/</g, "\\u003c") }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(serviceBreadcrumbJsonLd(path, "Applications mobiles")) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(clientAppsJsonLd(path)) }} />
 
       <div className="relative mx-auto max-w-5xl space-y-20 px-4 py-12 sm:px-6 lg:py-16">
         <section className="grid items-start gap-10 lg:grid-cols-[minmax(0,1.45fr)_minmax(0,1fr)] lg:gap-14">

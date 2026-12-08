@@ -20,7 +20,8 @@ export type App = {
   description: string;
   stores: string;
   icon: string;
-  screens: string[];
+  /** Captures dans /public/apps, avec un alt qui décrit ce que montre l'écran */
+  screens: { src: string; alt: string }[];
   url: string;
 };
 
@@ -121,7 +122,11 @@ export const apps: App[] = [
     description: "Afterworks et sorties à La Réunion",
     stores: "App Store et Google Play",
     icon: "/apps/zhappyro.webp",
-    screens: ["/apps/zhappyro-1.webp", "/apps/zhappyro-2.webp", "/apps/zhappyro-3.webp"],
+    screens: [
+      { src: "/apps/zhappyro-1.webp", alt: "Logo de l'application Z'Happyro : deux verres qui trinquent" },
+      { src: "/apps/zhappyro-2.webp", alt: "Accueil de l'application Z'Happyro avec une sortie proposée à Saint-Pierre, La Réunion" },
+      { src: "/apps/zhappyro-3.webp", alt: "Liste des événements de l'application Z'Happyro : soirées à La Réunion avec date, lieu et prix" },
+    ],
     url: "https://apps.apple.com/fr/app/zhappyro/id6795792875",
   },
   {
@@ -129,7 +134,11 @@ export const apps: App[] = [
     description: "Préparer un séjour sportif sur mesure",
     stores: "App Store",
     icon: "/apps/pitona.webp",
-    screens: ["/apps/pitona-1.webp", "/apps/pitona-2.webp", "/apps/pitona-3.webp"],
+    screens: [
+      { src: "/apps/pitona-1.webp", alt: "Application Pitona : fiche de la destination La Réunion pour un séjour sportif" },
+      { src: "/apps/pitona-2.webp", alt: "Application Pitona : choix du budget et du groupe pour préparer un séjour sportif" },
+      { src: "/apps/pitona-3.webp", alt: "Application Pitona : parcours de trail Boucle du Grand Bénare à La Réunion" },
+    ],
     url: "https://apps.apple.com/fr/app/pitona/id6794382877",
   },
 ];

@@ -109,11 +109,11 @@ export function AppCard({ app }: { app: App }) {
       className="group block overflow-hidden rounded-2xl border border-border bg-card transition duration-300 hover:-translate-y-0.5 hover:border-brand/50"
     >
       <div className="flex items-end justify-center gap-3 overflow-hidden bg-[#1a1724] px-4 pt-6">
-        {app.screens.map((src, i) => (
+        {app.screens.map((screen, i) => (
           <Image
-            key={src}
-            src={src}
-            alt=""
+            key={screen.src}
+            src={screen.src}
+            alt={screen.alt}
             width={300}
             height={650}
             sizes="140px"
