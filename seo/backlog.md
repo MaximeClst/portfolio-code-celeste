@@ -132,3 +132,8 @@
 3. /noel : bandeau remplacé par « Inscriptions closes », règlement conservé à la demande de Maxime (choix de 3 finalistes, vidéo du gagnant le 15/12). Après le 15/12 : lui demander le texte final, puis noindex ou conservation.
 4. Les neuf URL du sitemap sont indexées (rapport GSC du 4/12), SPS et VELORUN compris.
 5. Marque, H1 accueil, adresse/téléphone du balisage — attendent Maxime. Weekly suivant le 11/12.
+
+## Actualisation du 8 décembre
+1. ~~Alt des captures Z'Happyro/Pitona + JSON-LD ItemList des apps sur la page mobile~~ — **fait le 8/12** (`eb137bc`). Mobile et /works : pas de nouvelle demande d'indexation avant le 15/12 sans modification.
+2. Bas : og:image par page service ; en-têtes de sécurité dans `next.config.ts`.
+3. Marque, H1 accueil, adresse/téléphone du balisage — attendent Maxime. /noel : texte final après le 15/12. Weekly suivant le 11/12.
