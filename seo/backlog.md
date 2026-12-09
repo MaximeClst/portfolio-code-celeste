@@ -137,3 +137,9 @@
 1. ~~Alt des captures Z'Happyro/Pitona + JSON-LD ItemList des apps sur la page mobile~~ — **fait le 8/12** (`eb137bc`). Mobile et /works : pas de nouvelle demande d'indexation avant le 15/12 sans modification.
 2. Bas : og:image par page service ; en-têtes de sécurité dans `next.config.ts`.
 3. Marque, H1 accueil, adresse/téléphone du balisage — attendent Maxime. /noel : texte final après le 15/12. Weekly suivant le 11/12.
+
+## Actualisation du 9 décembre
+1. ~~Entité WebSite + `isPartOf` relié~~ — **fait le 9/12** (`a8fbdef`). Accueil : pas de nouvelle demande d'indexation avant le 16/12 sans modification.
+2. Bas : og:image par page service (décision de visuel à prendre avec Maxime) ; en-têtes de sécurité dans `next.config.ts` (hors SEO strict, accord à demander).
+3. Outil axe local à prévoir (axe-core est dans node_modules) : l'injection par CDN est refusée dans le navigateur.
+4. Marque, H1 accueil, adresse/téléphone du balisage — attendent Maxime. /noel : texte final après le 15/12. Weekly le 11/12.
