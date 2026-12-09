@@ -18,7 +18,7 @@ const worksJsonLd = {
   url: worksUrl,
   name: "Réalisations web et mobiles de Code Céleste",
   inLanguage: "fr-FR",
-  isPartOf: { "@type": "WebSite", url: SiteConfig.prodUrl, name: "Code Céleste" },
+  isPartOf: { "@type": "WebSite", "@id": `${SiteConfig.prodUrl}/#website`, url: `${SiteConfig.prodUrl}/`, name: "Code Céleste" },
   about: { "@type": "Place", name: "La Réunion" },
   mainEntity: {
     "@type": "ItemList",

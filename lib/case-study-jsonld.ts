@@ -35,7 +35,7 @@ export function caseStudyJsonLd(path: string, projectTitle: string, pageName: st
         url: pageUrl,
         name: pageName,
         inLanguage: "fr-FR",
-        isPartOf: { "@type": "WebSite", url: SiteConfig.prodUrl, name: "Code Céleste" },
+        isPartOf: { "@type": "WebSite", "@id": `${SiteConfig.prodUrl}/#website`, url: `${SiteConfig.prodUrl}/`, name: "Code Céleste" },
         breadcrumb: { "@id": `${pageUrl}#breadcrumb` },
         ...(about ? { about } : {}),
       },

@@ -23,6 +23,19 @@ export default function Home() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify({
           "@context": "https://schema.org",
+          "@graph": [
+          {
+            // Nom du site pour Google (« noms de sites ») : même nom que les titres,
+            // variante sans accent en alternateName (les deux graphies sont utilisées).
+            "@type": "WebSite",
+            "@id": `${SiteConfig.prodUrl}/#website`,
+            url: `${SiteConfig.prodUrl}/`,
+            name: "Code Céleste",
+            alternateName: ["Code Celeste", "code-celeste.com"],
+            inLanguage: "fr-FR",
+            publisher: { "@id": `${SiteConfig.prodUrl}/#organization` },
+          },
+          {
           "@type": "Organization",
           "@id": `${SiteConfig.prodUrl}/#organization`,
           name: SiteConfig.title,
@@ -49,6 +62,8 @@ export default function Home() {
             "https://youtube.com/@maximeceleste",
             "https://x.com/maxime_clst",
             "https://www.linkedin.com/in/code-celeste/",
+          ],
+          },
           ],
         }).replace(/</g, "\\u003c") }}
       />
