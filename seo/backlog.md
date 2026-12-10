@@ -150,3 +150,8 @@
 3. Idée suivante : section FAQ visible sur /application-mobile-reunion (+ FAQPage), réponses limitées aux faits publiés (MVP 2 000 €, 7 jours, 120 €/mois, app complète sur devis, apps clientes) — texte visible, à soumettre à Maxime si une réponse dépasse ces faits.
 4. Bas : og:image par page service (visuel à décider avec Maxime) ; en-têtes de sécurité (accord à demander).
 5. Marque, H1 accueil, adresse/téléphone du balisage — attendent Maxime. /noel : texte final après le 15/12. Weekly demain 11/12.
+
+## Complément du 10 décembre (après réponses de Maxime)
+1. ~~Marque~~ — **fait le 10/12** : graphie officielle « Code Celeste », sans accent (`25ac35b`, `2392a51`). Ne plus écrire « Code Céleste » ; « Maxime Céleste » (nom de personne) garde l'accent.
+2. **Adresse/téléphone** : déjà publics sur /mentions-legales (30 rue de la Bourgogne, Sainte-Clotilde, 97490 Saint-Denis ; 0693 65 14 05). Maxime a demandé s'ils étaient visibles ; attendre son accord explicite avant de les ajouter au JSON-LD Organization (ProfessionalService).
+3. Accueil : pas de nouvelle demande d'indexation avant le 17/12 sans modification.
