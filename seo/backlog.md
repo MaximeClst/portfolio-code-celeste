@@ -143,3 +143,10 @@
 2. Bas : og:image par page service (décision de visuel à prendre avec Maxime) ; en-têtes de sécurité dans `next.config.ts` (hors SEO strict, accord à demander).
 3. Outil axe local à prévoir (axe-core est dans node_modules) : l'injection par CDN est refusée dans le navigateur.
 4. Marque, H1 accueil, adresse/téléphone du balisage — attendent Maxime. /noel : texte final après le 15/12. Weekly le 11/12.
+
+## Actualisation du 10 décembre
+1. ~~FAQPage JSON-LD page artisan~~ — **fait le 10/12** (`e389676`). Artisan : pas de nouvelle demande d'indexation avant le 17/12 sans modification.
+2. ~~Outil axe local~~ — **fait le 10/12** : `seo/scripts/axe_check.py`.
+3. Idée suivante : section FAQ visible sur /application-mobile-reunion (+ FAQPage), réponses limitées aux faits publiés (MVP 2 000 €, 7 jours, 120 €/mois, app complète sur devis, apps clientes) — texte visible, à soumettre à Maxime si une réponse dépasse ces faits.
+4. Bas : og:image par page service (visuel à décider avec Maxime) ; en-têtes de sécurité (accord à demander).
+5. Marque, H1 accueil, adresse/téléphone du balisage — attendent Maxime. /noel : texte final après le 15/12. Weekly demain 11/12.
