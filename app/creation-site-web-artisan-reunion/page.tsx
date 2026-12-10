@@ -81,6 +81,19 @@ export default function ArtisanPage() {
         offers: serviceOffers,
       }).replace(/</g, "\\u003c") }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(serviceBreadcrumbJsonLd(path, "Sites pour artisans")) }} />
+      {/* FAQPage : reprend mot pour mot la section « Questions fréquentes » visible plus bas. */}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString({
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "@id": `${SiteConfig.prodUrl}${path}#faq`,
+        url: `${SiteConfig.prodUrl}${path}`,
+        inLanguage: "fr-FR",
+        mainEntity: faq.map((f) => ({
+          "@type": "Question",
+          name: f.q,
+          acceptedAnswer: { "@type": "Answer", text: f.a },
+        })),
+      }) }} />
 
       <div className="relative mx-auto max-w-5xl space-y-20 px-4 py-12 sm:px-6 lg:py-16">
         <section className="grid items-start gap-10 lg:grid-cols-[minmax(0,1.45fr)_minmax(0,1fr)] lg:gap-14">
