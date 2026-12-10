@@ -25,13 +25,13 @@ export default function Home() {
           "@context": "https://schema.org",
           "@graph": [
           {
-            // Nom du site pour Google (« noms de sites ») : même nom que les titres,
-            // variante sans accent en alternateName (les deux graphies sont utilisées).
+            // Nom du site pour Google (« noms de sites ») : même nom que les titres.
+            // Graphie officielle « Code Celeste », sans accent (choix de Maxime, 10/12/2026).
             "@type": "WebSite",
             "@id": `${SiteConfig.prodUrl}/#website`,
             url: `${SiteConfig.prodUrl}/`,
             name: "Code Celeste",
-            alternateName: ["Code Celeste", "code-celeste.com"],
+            alternateName: ["code-celeste.com"],
             inLanguage: "fr-FR",
             publisher: { "@id": `${SiteConfig.prodUrl}/#organization` },
           },
