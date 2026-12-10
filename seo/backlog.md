@@ -153,5 +153,5 @@
 
 ## Complément du 10 décembre (après réponses de Maxime)
 1. ~~Marque~~ — **fait le 10/12** : graphie officielle « Code Celeste », sans accent (`25ac35b`, `2392a51`). Ne plus écrire « Code Céleste » ; « Maxime Céleste » (nom de personne) garde l'accent.
-2. **Adresse/téléphone** : déjà publics sur /mentions-legales (30 rue de la Bourgogne, Sainte-Clotilde, 97490 Saint-Denis ; 0693 65 14 05). Maxime a demandé s'ils étaient visibles ; attendre son accord explicite avant de les ajouter au JSON-LD Organization (ProfessionalService).
+2. ~~Adresse/téléphone dans le JSON-LD~~ — **fait le 10/12** (`ceeaa78`), accord de Maxime : ProfessionalService + PostalAddress + téléphone, aussi dans /llms.txt. Garder NAP identique partout (mentions légales, fiche Google, annuaires).
 3. Accueil : pas de nouvelle demande d'indexation avant le 17/12 sans modification.
