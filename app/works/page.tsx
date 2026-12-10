@@ -5,10 +5,10 @@ import { apps, sites } from "../_landing/home/data";
 import { AppCard, SiteCard } from "../_landing/home/Realisations";
 import { Eyebrow, HomeFooter, SideProjects } from "../_landing/home/Sections";
 
-export const metadata = pageMetadata("Réalisations web et mobiles | Code Céleste, La Réunion", "Sites web et applications mobiles réalisés à La Réunion par Code Céleste : SCMOI, L2KJ Services, O'Milles Déco, Smart Power System, Z'Happyro…", "/works");
+export const metadata = pageMetadata("Réalisations web et mobiles | Code Celeste, La Réunion", "Sites web et applications mobiles réalisés à La Réunion par Code Celeste : SCMOI, L2KJ Services, O'Milles Déco, Smart Power System, Z'Happyro…", "/works");
 
 const worksUrl = `${SiteConfig.prodUrl}/works`;
-const creator = { "@type": "Organization", "@id": `${SiteConfig.prodUrl}/#organization`, name: "Code Céleste" };
+const creator = { "@type": "Organization", "@id": `${SiteConfig.prodUrl}/#organization`, name: "Code Celeste" };
 
 // Liste des réalisations en données structurées, depuis la même source que la page.
 const worksJsonLd = {
@@ -16,9 +16,9 @@ const worksJsonLd = {
   "@type": "CollectionPage",
   "@id": `${worksUrl}#page`,
   url: worksUrl,
-  name: "Réalisations web et mobiles de Code Céleste",
+  name: "Réalisations web et mobiles de Code Celeste",
   inLanguage: "fr-FR",
-  isPartOf: { "@type": "WebSite", "@id": `${SiteConfig.prodUrl}/#website`, url: `${SiteConfig.prodUrl}/`, name: "Code Céleste" },
+  isPartOf: { "@type": "WebSite", "@id": `${SiteConfig.prodUrl}/#website`, url: `${SiteConfig.prodUrl}/`, name: "Code Celeste" },
   about: { "@type": "Place", name: "La Réunion" },
   mainEntity: {
     "@type": "ItemList",

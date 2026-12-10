@@ -9,7 +9,7 @@ import Link from "next/link";
 import { Footer } from "../../_landing/Footer";
 import { Header } from "../../_landing/Header";
 
-export const metadata = pageMetadata("Site VELORUN Festival | Réalisation Code Céleste", "Découvrez le site du VELORUN Festival à La Réunion réalisé par Code Céleste : présentation de l’événement, parcours et informations pratiques.", "/works/velorun-festival");
+export const metadata = pageMetadata("Site VELORUN Festival | Réalisation Code Celeste", "Découvrez le site du VELORUN Festival à La Réunion réalisé par Code Celeste : présentation de l’événement, parcours et informations pratiques.", "/works/velorun-festival");
 
 export default function VeloRunFestivalPage() {
   return (
@@ -21,7 +21,7 @@ export default function VeloRunFestivalPage() {
 
       <div className="relative z-10">
         <Header />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(caseStudyJsonLd("/works/velorun-festival", "VELORUN Festival", "Site VELORUN Festival | Réalisation Code Céleste")) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(caseStudyJsonLd("/works/velorun-festival", "VELORUN Festival", "Site VELORUN Festival | Réalisation Code Celeste")) }} />
 
         <section className="container mx-auto px-4 py-24">
           <CaseStudyBreadcrumb projectTitle="VELORUN Festival" />

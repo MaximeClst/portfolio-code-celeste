@@ -14,7 +14,7 @@ import {
   SideProjects,
 } from "./_landing/home/Sections";
 
-export const metadata = pageMetadata("Sites web et applications à La Réunion | Code Céleste", "Création de sites web et applications mobiles à La Réunion avec Maxime, développeur indépendant. Découvrez les réalisations et demandez une estimation.", "/");
+export const metadata = pageMetadata("Sites web et applications à La Réunion | Code Celeste", "Création de sites web et applications mobiles à La Réunion avec Maxime, développeur indépendant. Découvrez les réalisations et demandez une estimation.", "/");
 
 export default function Home() {
   return (
@@ -30,7 +30,7 @@ export default function Home() {
             "@type": "WebSite",
             "@id": `${SiteConfig.prodUrl}/#website`,
             url: `${SiteConfig.prodUrl}/`,
-            name: "Code Céleste",
+            name: "Code Celeste",
             alternateName: ["Code Celeste", "code-celeste.com"],
             inLanguage: "fr-FR",
             publisher: { "@id": `${SiteConfig.prodUrl}/#organization` },

@@ -30,14 +30,14 @@ const serviceOffers = formulas.map((f) => ({
   eligibleCustomerType: "http://purl.org/goodrelations/v1#Business",
   url: `${SiteConfig.prodUrl}${path}#offres`,
 }));
-const title = "Création de site web artisan à La Réunion | Code Céleste";
+const title = "Création de site web artisan à La Réunion | Code Celeste";
 const description = "Site vitrine pour artisan à La Réunion : 1 000 € prix fixe ou 169 €/mois sans avance, maquette offerte, en ligne en 7 jours. Découvrez le projet SCMOI.";
 
 export const metadata = {
   ...pageMetadata(title, description, path),
   openGraph: {
     ...pageMetadata(title, description, path).openGraph,
-    images: [{ url: "/social/code-celeste-logo-v2.png", width: 512, height: 512, alt: "Logo Code Céleste" }],
+    images: [{ url: "/social/code-celeste-logo-v2.png", width: 512, height: 512, alt: "Logo Code Celeste" }],
   },
   twitter: { card: "summary" as const, title, description, images: ["/social/code-celeste-logo-v2.png"] },
 };
@@ -76,7 +76,7 @@ export default function ArtisanPage() {
         serviceType: "Création de site vitrine",
         url: `${SiteConfig.prodUrl}${path}`,
         description,
-        provider: { "@type": "Organization", "@id": `${SiteConfig.prodUrl}/#organization`, name: "Code Céleste", url: SiteConfig.prodUrl },
+        provider: { "@type": "Organization", "@id": `${SiteConfig.prodUrl}/#organization`, name: "Code Celeste", url: SiteConfig.prodUrl },
         areaServed: { "@type": "AdministrativeArea", name: "La Réunion" },
         offers: serviceOffers,
       }).replace(/</g, "\\u003c") }} />
@@ -108,7 +108,7 @@ export default function ArtisanPage() {
               <span className="font-serif font-normal italic text-violet-300">à La Réunion</span>
             </h1>
             <p className="mt-6 text-lg leading-relaxed text-foreground/90">Vos futurs clients veulent voir votre travail, comprendre vos prestations et savoir comment vous joindre. Je conçois votre site vitrine autour de ces trois besoins.</p>
-            <p className="mt-4 leading-relaxed text-muted-foreground">Je suis Maxime, de Code Céleste. Nous partons de votre activité, de vos photos et de votre zone d’intervention pour préparer un site qui présente clairement votre entreprise.</p>
+            <p className="mt-4 leading-relaxed text-muted-foreground">Je suis Maxime, de Code Celeste. Nous partons de votre activité, de vos photos et de votre zone d’intervention pour préparer un site qui présente clairement votre entreprise.</p>
             <div className="mt-8 flex flex-wrap items-center gap-5">
               <QuoteButton />
               <a href="#realisations" className="inline-flex items-center gap-1.5 text-sm font-medium text-violet-300 transition-colors hover:text-foreground">Voir les sites d’artisans réalisés <ArrowUpRight className="size-4" aria-hidden /></a>

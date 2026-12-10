@@ -11,7 +11,7 @@ import { Eyebrow, HomeFooter } from "../_landing/home/Sections";
 import { QuoteButton } from "./QuoteButton";
 
 const path = "/application-mobile-reunion";
-const title = "Application mobile à La Réunion | Code Céleste";
+const title = "Application mobile à La Réunion | Code Celeste";
 const description = "Développement d’applications iOS et Android à La Réunion avec Maxime. MVP dès 2 000 € ou application sur mesure : découvrez les projets et préparez votre devis.";
 const baseMetadata = pageMetadata(title, description, path);
 
@@ -44,7 +44,7 @@ export const metadata = {
   ...baseMetadata,
   openGraph: {
     ...baseMetadata.openGraph,
-    images: [{ url: "/social/code-celeste-logo-v2.png", width: 512, height: 512, alt: "Logo Code Céleste" }],
+    images: [{ url: "/social/code-celeste-logo-v2.png", width: 512, height: 512, alt: "Logo Code Celeste" }],
   },
   twitter: { card: "summary" as const, title, description, images: ["/social/code-celeste-logo-v2.png"] },
 };
@@ -71,7 +71,7 @@ export default function MobilePage() {
         serviceType: "Développement d’applications mobiles",
         url: `${SiteConfig.prodUrl}${path}`,
         description,
-        provider: { "@type": "Organization", "@id": `${SiteConfig.prodUrl}/#organization`, name: "Code Céleste", url: SiteConfig.prodUrl },
+        provider: { "@type": "Organization", "@id": `${SiteConfig.prodUrl}/#organization`, name: "Code Celeste", url: SiteConfig.prodUrl },
         areaServed: { "@type": "AdministrativeArea", name: "La Réunion" },
         offers: serviceOffers,
       }).replace(/</g, "\\u003c") }} />
@@ -91,7 +91,7 @@ export default function MobilePage() {
               <span className="font-serif font-normal italic text-violet-300">à La Réunion</span>
             </h1>
             <p className="mt-6 text-lg leading-relaxed text-foreground/90">Je développe des applications mobiles iOS et Android pour les entrepreneurs et les entreprises à La Réunion. Vous pouvez commencer par un MVP pour tester votre idée, ou cadrer une application sur mesure.</p>
-            <p className="mt-4 leading-relaxed text-muted-foreground">Je suis Maxime, de Code Céleste. Nous définissons ensemble ce que votre première version doit permettre de faire, avant de choisir les fonctionnalités à construire.</p>
+            <p className="mt-4 leading-relaxed text-muted-foreground">Je suis Maxime, de Code Celeste. Nous définissons ensemble ce que votre première version doit permettre de faire, avant de choisir les fonctionnalités à construire.</p>
             <div className="mt-8 flex flex-wrap items-center gap-5">
               <QuoteButton />
               <a href="#projets-mobiles" className="inline-flex items-center gap-1.5 text-sm font-medium text-violet-300 transition-colors hover:text-foreground">Découvrir les apps publiées <ArrowUpRight className="size-4" aria-hidden /></a>

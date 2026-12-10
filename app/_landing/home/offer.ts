@@ -107,7 +107,7 @@ export const formulas: Formula[] = [
       "Prélèvement automatique après la mise en ligne.",
       "Le site vous appartient après la 12e mensualité.",
       "Rachat possible à tout moment en réglant les mensualités restantes.",
-      "Arrêt avant 12 mois sans régler le solde : le site est retiré et reste à Code Céleste.",
+      "Arrêt avant 12 mois sans régler le solde : le site est retiré et reste à Code Celeste.",
     ],
     after: AFTER,
     cta: "Choisir le Zéro Avance",

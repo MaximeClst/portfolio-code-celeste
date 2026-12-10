@@ -3,7 +3,7 @@ import { SiteConfig } from "@/site.config";
 import { A, LegalPage, LegalSection } from "../_landing/LegalPage";
 
 export const metadata = pageMetadata(
-  "Mentions légales | Code Céleste",
+  "Mentions légales | Code Celeste",
   "Mentions légales du site code-celeste.com : éditeur, hébergeur, propriété intellectuelle et données personnelles.",
   "/mentions-legales"
 );

@@ -9,7 +9,7 @@ import Link from "next/link";
 import { Footer } from "../../_landing/Footer";
 import { Header } from "../../_landing/Header";
 
-export const metadata = pageMetadata("Site Smart Power System | Réalisation Code Céleste", "Site vitrine réalisé par Code Céleste pour Smart Power System, une équipe de coachs sportifs spécialisés en force athlétique et coaching en ligne.", "/works/smart-power-system");
+export const metadata = pageMetadata("Site Smart Power System | Réalisation Code Celeste", "Site vitrine réalisé par Code Celeste pour Smart Power System, une équipe de coachs sportifs spécialisés en force athlétique et coaching en ligne.", "/works/smart-power-system");
 
 export default function SmartPowerSystemPage() {
   return (
@@ -22,7 +22,7 @@ export default function SmartPowerSystemPage() {
       {/* Contenu par-dessus le background */}
       <div className="relative z-10">
         <Header />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(caseStudyJsonLd("/works/smart-power-system", "Smart Power System", "Site Smart Power System | Réalisation Code Céleste")) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(caseStudyJsonLd("/works/smart-power-system", "Smart Power System", "Site Smart Power System | Réalisation Code Celeste")) }} />
 
         <section className="container mx-auto px-4 py-24">
           <CaseStudyBreadcrumb projectTitle="Smart Power System" />

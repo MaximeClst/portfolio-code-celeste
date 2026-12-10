@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 import { pageMetadata } from "@/lib/seo";
 
 const adsMetadata = pageMetadata(
-  "Votre site artisan à La Réunion | Code Céleste",
+  "Votre site artisan à La Réunion | Code Celeste",
   "Découvrez une page personnalisée pour votre entreprise à La Réunion et échangez avec Maxime sur votre projet de site web.",
   "/ads",
 );
@@ -17,13 +17,13 @@ export const metadata: Metadata = {
       width: 512,
       height: 512,
       type: "image/png",
-      alt: "Logo Code Céleste",
+      alt: "Logo Code Celeste",
     }],
   },
   twitter: {
     ...adsMetadata.twitter,
     card: "summary",
-    images: [{ url: "/social/code-celeste-logo-v2.png", alt: "Logo Code Céleste" }],
+    images: [{ url: "/social/code-celeste-logo-v2.png", alt: "Logo Code Celeste" }],
   },
 };
 

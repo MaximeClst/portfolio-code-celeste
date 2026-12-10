@@ -6,7 +6,7 @@ import { SiteConfig } from "@/site.config";
 // Aucun résultat chiffré ni avis dans le balisage.
 export function caseStudyJsonLd(path: string, projectTitle: string, pageName: string) {
   const pageUrl = `${SiteConfig.prodUrl}${path}`;
-  const creator = { "@type": "Organization", "@id": `${SiteConfig.prodUrl}/#organization`, name: "Code Céleste" };
+  const creator = { "@type": "Organization", "@id": `${SiteConfig.prodUrl}/#organization`, name: "Code Celeste" };
   const site = sites.find((s) => s.title === projectTitle);
   const app = apps.find((a) => a.title === projectTitle);
   const side = sideProjects.find((p) => p.title === projectTitle);
@@ -35,7 +35,7 @@ export function caseStudyJsonLd(path: string, projectTitle: string, pageName: st
         url: pageUrl,
         name: pageName,
         inLanguage: "fr-FR",
-        isPartOf: { "@type": "WebSite", "@id": `${SiteConfig.prodUrl}/#website`, url: `${SiteConfig.prodUrl}/`, name: "Code Céleste" },
+        isPartOf: { "@type": "WebSite", "@id": `${SiteConfig.prodUrl}/#website`, url: `${SiteConfig.prodUrl}/`, name: "Code Celeste" },
         breadcrumb: { "@id": `${pageUrl}#breadcrumb` },
         ...(about ? { about } : {}),
       },
@@ -59,7 +59,7 @@ export function clientAppsJsonLd(path: string) {
     "@context": "https://schema.org",
     "@type": "ItemList",
     "@id": `${pageUrl}#apps`,
-    name: "Applications mobiles clientes publiées par Code Céleste",
+    name: "Applications mobiles clientes publiées par Code Celeste",
     numberOfItems: apps.length,
     itemListElement: apps.map((a, i) => ({
       "@type": "ListItem",
@@ -71,7 +71,7 @@ export function clientAppsJsonLd(path: string) {
         url: a.url,
         image: a.screens.map((s) => `${SiteConfig.prodUrl}${s.src}`),
         operatingSystem: a.stores.includes("Google Play") ? "iOS, Android" : "iOS",
-        creator: { "@type": "Organization", "@id": `${SiteConfig.prodUrl}/#organization`, name: "Code Céleste" },
+        creator: { "@type": "Organization", "@id": `${SiteConfig.prodUrl}/#organization`, name: "Code Celeste" },
       },
     })),
   };

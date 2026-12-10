@@ -342,7 +342,7 @@ const faqs = [
   },
   {
     q: "Je peux arrêter quand je veux ?",
-    a: `Le Suivi est sans engagement et sans frais de résiliation. ${SUIVI_END} Avec le Site Péi Zéro Avance, le site vous appartient après la 12e mensualité ; vous pouvez le racheter à tout moment en réglant les mensualités restantes. Si vous arrêtez avant 12 mois sans régler le solde, le site est retiré et reste à Code Céleste.`,
+    a: `Le Suivi est sans engagement et sans frais de résiliation. ${SUIVI_END} Avec le Site Péi Zéro Avance, le site vous appartient après la 12e mensualité ; vous pouvez le racheter à tout moment en réglant les mensualités restantes. Si vous arrêtez avant 12 mois sans régler le solde, le site est retiré et reste à Code Celeste.`,
   },
   {
     q: "Combien ça coûte ?",
@@ -995,7 +995,7 @@ export default function CodeCelesteLanding() {
         <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
           <LogoIcon size={36} />
           <span style={{ fontWeight: 600, fontSize: 16 }}>
-            Code <span style={{ color: PL }}>Céleste</span>
+            Code <span style={{ color: PL }}>Celeste</span>
           </span>
         </div>
         <button
@@ -1370,7 +1370,7 @@ export default function CodeCelesteLanding() {
                 background: "rgba(52,211,153,0.05)",
               }}
             >
-              Code Céleste ✨
+              Code Celeste ✨
             </div>
           </div>
           {compRows.map((r, i) => (
@@ -1446,7 +1446,7 @@ export default function CodeCelesteLanding() {
               boxShadow: `0 0 30px ${P}33`,
             }}
           >
-            Je choisis Code Céleste →
+            Je choisis Code Celeste →
           </button>
         </div>
       </RevealSection>
@@ -1610,7 +1610,7 @@ export default function CodeCelesteLanding() {
                 marginBottom: 20,
               }}
             >
-              "J'ai créé Code Céleste pour que les artisans réunionnais aient un
+              "J'ai créé Code Celeste pour que les artisans réunionnais aient un
               site qui donne envie d'appeler. Pas juste une jolie vitrine : un
               outil qui transforme les visiteurs en demandes de devis."
             </p>
@@ -1658,7 +1658,7 @@ export default function CodeCelesteLanding() {
             >
               <Image
                 src={MAXIME_PHOTO}
-                alt="Maxime, fondateur de Code Céleste"
+                alt="Maxime, fondateur de Code Celeste"
                 width={120}
                 height={120}
                 style={{
@@ -2193,7 +2193,7 @@ export default function CodeCelesteLanding() {
         <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
           <LogoIcon size={24} />
           <span style={{ fontSize: 13, color: MUT }}>
-            © 2026 Code Céleste — Sites web pour artisans à La Réunion 🇷🇪
+            © 2026 Code Celeste — Sites web pour artisans à La Réunion 🇷🇪
           </span>
         </div>
         <div

@@ -4,7 +4,7 @@ import { SiteConfig } from "@/site.config";
 import { A, LegalList, LegalPage, LegalSection } from "../_landing/LegalPage";
 
 export const metadata = pageMetadata(
-  "Politique de confidentialité | Code Céleste",
+  "Politique de confidentialité | Code Celeste",
   "Comment Code Celeste utilise les données transmises par le formulaire de devis et la prise de rendez-vous, et comment gérer les cookies.",
   "/politique-de-confidentialite"
 );

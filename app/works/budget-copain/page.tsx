@@ -9,7 +9,7 @@ import Link from "next/link";
 import { Footer } from "../../_landing/Footer";
 import { Header } from "../../_landing/Header";
 
-export const metadata = pageMetadata("Application Budget Copain | Réalisation Code Céleste", "Découvrez Budget Copain, application mobile de gestion de budget développée par Code Céleste avec React Native et Expo.", "/works/budget-copain");
+export const metadata = pageMetadata("Application Budget Copain | Réalisation Code Celeste", "Découvrez Budget Copain, application mobile de gestion de budget développée par Code Celeste avec React Native et Expo.", "/works/budget-copain");
 
 export default function BudgetCopainPage() {
   return (
@@ -21,7 +21,7 @@ export default function BudgetCopainPage() {
 
       <div className="relative z-10">
         <Header />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(caseStudyJsonLd("/works/budget-copain", "Budget Copain", "Application Budget Copain | Réalisation Code Céleste")) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(caseStudyJsonLd("/works/budget-copain", "Budget Copain", "Application Budget Copain | Réalisation Code Celeste")) }} />
 
         <section className="container mx-auto px-4 py-24">
           <CaseStudyBreadcrumb projectTitle="Budget Copain" />

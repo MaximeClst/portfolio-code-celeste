@@ -23,9 +23,9 @@ const url = (path: string) => `${SiteConfig.prodUrl}${path}`;
 
 function body() {
   const lines: string[] = [
-    "# Code Céleste",
+    "# Code Celeste",
     "",
-    "> Code Céleste est l'activité de Maxime Céleste, développeur indépendant à La Réunion (Saint-Denis). Il crée des sites vitrines pour artisans, commerçants et TPE réunionnais, et des applications mobiles iOS et Android.",
+    "> Code Celeste est l'activité de Maxime Céleste, développeur indépendant à La Réunion (Saint-Denis). Il crée des sites vitrines pour artisans, commerçants et TPE réunionnais, et des applications mobiles iOS et Android.",
     "",
     `- Promesse : ${PROMISE}`,
     `- Interlocuteur unique : Maxime, réponse sous ${RESPONSE_DELAY}, contact ${SiteConfig.email.contact}.`,

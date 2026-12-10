@@ -18,14 +18,14 @@ export function pageMetadata(title: string, description: string, path: string): 
         width: 512,
         height: 512,
         type: "image/png",
-        alt: "Logo Code Céleste",
+        alt: "Logo Code Celeste",
       }],
     },
     twitter: {
       card: "summary",
       title,
       description,
-      images: [{ url: "/social/code-celeste-logo-v2.png", alt: "Logo Code Céleste" }],
+      images: [{ url: "/social/code-celeste-logo-v2.png", alt: "Logo Code Celeste" }],
     },
   };
 }
