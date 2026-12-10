@@ -36,7 +36,9 @@ export default function Home() {
             publisher: { "@id": `${SiteConfig.prodUrl}/#organization` },
           },
           {
-          "@type": "Organization",
+          // ProfessionalService (entreprise locale) : adresse et téléphone publiés sur
+          // /mentions-legales, ajoutés au balisage avec l'accord de Maxime (10/12/2026).
+          "@type": ["Organization", "ProfessionalService"],
           "@id": `${SiteConfig.prodUrl}/#organization`,
           name: SiteConfig.title,
           // Raison sociale et fondateur : faits publiés sur /mentions-legales.
@@ -56,6 +58,15 @@ export default function Home() {
           },
           description: SiteConfig.description,
           email: SiteConfig.email.contact,
+          telephone: "+262693651405",
+          address: {
+            "@type": "PostalAddress",
+            streetAddress: "30 rue de la Bourgogne, Sainte-Clotilde",
+            postalCode: "97490",
+            addressLocality: "Saint-Denis",
+            addressRegion: "La Réunion",
+            addressCountry: "RE",
+          },
           areaServed: { "@type": "AdministrativeArea", name: "La Réunion" },
           sameAs: [
             "https://www.instagram.com/code_celeste/",

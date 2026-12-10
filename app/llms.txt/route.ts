@@ -28,7 +28,7 @@ function body() {
     "> Code Celeste est l'activité de Maxime Céleste, développeur indépendant à La Réunion (Saint-Denis). Il crée des sites vitrines pour artisans, commerçants et TPE réunionnais, et des applications mobiles iOS et Android.",
     "",
     `- Promesse : ${PROMISE}`,
-    `- Interlocuteur unique : Maxime, réponse sous ${RESPONSE_DELAY}, contact ${SiteConfig.email.contact}.`,
+    `- Interlocuteur unique : Maxime, réponse sous ${RESPONSE_DELAY}, contact ${SiteConfig.email.contact} ou 0693 65 14 05.`,
     `- Capacité : ${RARITY}`,
     `- ${NOT_GUARANTEED}`,
     "",
@@ -77,7 +77,7 @@ function body() {
     `- [Smart Power System](${url("/works/smart-power-system")}) : site d'une équipe de coachs sportifs.`,
     `- [VELORUN Festival](${url("/works/velorun-festival")}) : site du festival à La Réunion (présentation, parcours, informations pratiques).`,
     `- [Budget Copain](${url("/works/budget-copain")}) : application mobile de gestion de budget.`,
-    `- [Mentions légales](${url("/mentions-legales")}) : SIRET 831 141 635 00027.`,
+    `- [Mentions légales](${url("/mentions-legales")}) : SIRET 831 141 635 00027, 30 rue de la Bourgogne, Sainte-Clotilde, 97490 Saint-Denis, La Réunion.`,
     ""
   );
 
