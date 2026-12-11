@@ -56,6 +56,14 @@ const brief = [
   { title: "Avec quelles contraintes ?", text: "Précisez les appareils visés, votre budget et votre date souhaitée. Les besoins comme les paiements, les notifications ou l’usage sans réseau se cadrent explicitement." },
 ];
 
+// FAQ : uniquement des faits déjà publiés sur cette page (offre MVP, maintenance, devis, brief).
+const faq = [
+  { q: "Combien coûte une application mobile à La Réunion ?", a: `Le MVP mobile démarre à 2 000 €, avec une maintenance à ${mvpMaintenance} €/mois. Une application sur mesure est chiffrée sur devis, selon les profils d’utilisateurs, les parcours et les outils à connecter.` },
+  { q: "En combien de temps un MVP est-il livré ?", a: "L’offre MVP mobile est livrée en 7 jours. Le périmètre et le calendrier de votre projet sont cadrés ensemble au devis." },
+  { q: "L’application fonctionnera-t-elle sur iPhone et Android ?", a: "Oui. Je développe des applications mobiles iOS et Android, comme les apps clientes publiées sur les stores présentées sur cette page." },
+  { q: "Faut-il un cahier des charges pour demander un devis ?", a: "Non. Indiquez à qui s’adresse l’application, ce qu’elle doit permettre de faire, l’existant à connecter et vos contraintes : appareils visés, budget et date souhaitée. Le parcours d’estimation prépare notre échange." },
+];
+
 export default function MobilePage() {
   return (
     <main className="relative min-h-dvh bg-background text-foreground">
@@ -77,6 +85,19 @@ export default function MobilePage() {
       }).replace(/</g, "\\u003c") }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(serviceBreadcrumbJsonLd(path, "Applications mobiles")) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(clientAppsJsonLd(path)) }} />
+      {/* FAQPage : reprend mot pour mot la section « Questions fréquentes » visible plus bas. */}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString({
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "@id": `${SiteConfig.prodUrl}${path}#faq`,
+        url: `${SiteConfig.prodUrl}${path}`,
+        inLanguage: "fr-FR",
+        mainEntity: faq.map((f) => ({
+          "@type": "Question",
+          name: f.q,
+          acceptedAnswer: { "@type": "Answer", text: f.a },
+        })),
+      }) }} />
 
       <div className="relative mx-auto max-w-5xl space-y-20 px-4 py-12 sm:px-6 lg:py-16">
         <section className="grid items-start gap-10 lg:grid-cols-[minmax(0,1.45fr)_minmax(0,1fr)] lg:gap-14">
@@ -164,6 +185,19 @@ export default function MobilePage() {
               </li>
             ))}
           </ul>
+        </section>
+
+        <section id="faq" className="scroll-mt-24">
+          <Eyebrow>Questions fréquentes</Eyebrow>
+          <h2 className="mt-2 text-2xl font-semibold tracking-tight sm:text-3xl">Vos questions avant de lancer une application</h2>
+          <div className="mt-6 grid gap-4 md:grid-cols-2">
+            {faq.map((f) => (
+              <div key={f.q} className="rounded-2xl border border-border bg-card p-6">
+                <h3 className="font-medium">{f.q}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{f.a}</p>
+              </div>
+            ))}
+          </div>
         </section>
 
         <section className="rounded-3xl border border-brand/40 bg-gradient-to-br from-brand/25 via-card to-card p-8 sm:p-10">
