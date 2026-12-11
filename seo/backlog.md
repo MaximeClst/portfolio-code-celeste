@@ -155,3 +155,10 @@
 1. ~~Marque~~ — **fait le 10/12** : graphie officielle « Code Celeste », sans accent (`25ac35b`, `2392a51`). Ne plus écrire « Code Céleste » ; « Maxime Céleste » (nom de personne) garde l'accent.
 2. ~~Adresse/téléphone dans le JSON-LD~~ — **fait le 10/12** (`ceeaa78`), accord de Maxime : ProfessionalService + PostalAddress + téléphone, aussi dans /llms.txt. Garder NAP identique partout (mentions légales, fiche Google, annuaires).
 3. Accueil : pas de nouvelle demande d'indexation avant le 17/12 sans modification.
+
+## Actualisation du 11 décembre
+1. ~~FAQ visible + FAQPage sur /application-mobile-reunion~~ — **fait le 11/12** (`7d17e2a`).
+2. **Indexation à demander** pour /application-mobile-reunion dès que Search Console est de nouveau accessible (reconnexion Google du compte /u/2 requise — à faire par Maxime).
+3. WEBANANAS publie 6 nouvelles réalisations (Cap ou pas cap 974, Laura Larivière, Mascarel Conciergerie, Roches Noires, Salty Agency, Zartist) : leur levier est le volume de preuves. Le nôtre reste d'étoffer SPS/VELORUN/Budget Copain (contenu mince) avec faits/captures de Maxime.
+4. Weekly restant : /seo technical, /seo local, /seo geo, 25 prompts IA (outil non connecté), chiffres GSC.
+5. Bas : og:image par page service (visuel à décider) ; en-têtes de sécurité (accord à demander). /noel : texte final après le 15/12. Prochain Weekly le 18/12.

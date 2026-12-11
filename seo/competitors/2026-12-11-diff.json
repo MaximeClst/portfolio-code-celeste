@@ -1,0 +1,29 @@
+[
+ {
+  "url": "https://www.webananas.re/page-sitemap.xml",
+  "added": [],
+  "removed": [],
+  "lastmod_changed": []
+ },
+ {
+  "url": "https://www.webananas.re/post-sitemap.xml",
+  "added": [],
+  "removed": [],
+  "lastmod_changed": []
+ },
+ {
+  "url": "https://www.webananas.re/realisation-sitemap.xml",
+  "added": [
+   "https://www.webananas.re/realisation/cap-ou-pas-cap-974/",
+   "https://www.webananas.re/realisation/laura-lariviere/",
+   "https://www.webananas.re/realisation/mascarel-conciergerie/",
+   "https://www.webananas.re/realisation/roches-noires/",
+   "https://www.webananas.re/realisation/salty-agency/",
+   "https://www.webananas.re/realisation/zartist/"
+  ],
+  "removed": [],
+  "lastmod_changed": [
+   "https://www.webananas.re/realisation/"
+  ]
+ }
+]
