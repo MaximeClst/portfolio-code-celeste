@@ -8,8 +8,9 @@ import { PageTopBar } from "../_landing/home/ContactCTA";
 import { sites } from "../_landing/home/data";
 import { SiteCard } from "../_landing/home/Realisations";
 import { Formulas, Guarantees, Suivi } from "../_landing/home/Offers";
-import { B2B_NOTICE, formulas, NOT_INCLUDED, PRICING_SUMMARY, RESPONSE_DELAY, VAT_NOTICE } from "../_landing/home/offer";
+import { B2B_NOTICE, formulas, RESPONSE_DELAY, VAT_NOTICE } from "../_landing/home/offer";
 import { Eyebrow, HomeFooter, Reviews } from "../_landing/home/Sections";
+import { faq } from "./faq";
 import { QuoteButton } from "./QuoteButton";
 
 const path = "/creation-site-web-artisan-reunion";
@@ -52,13 +53,6 @@ const checklist = [
   "Les communes où vous intervenez réellement et les conditions de déplacement à préciser.",
   "Des photos de vos réalisations que vous êtes autorisé à publier, accompagnées d’une courte description.",
   "Votre logo, vos coordonnées professionnelles et le moyen de contact que vous souhaitez privilégier.",
-];
-
-const faq = [
-  { q: "Un site remplace-t-il ma page Facebook ?", a: "Les deux peuvent se compléter. Votre site rassemble vos prestations, vos réalisations et vos coordonnées à une adresse que vous pouvez partager sur vos réseaux sociaux, vos cartes et vos devis." },
-  { q: "Quel budget prévoir ?", a: `${PRICING_SUMMARY} ${NOT_INCLUDED} ${VAT_NOTICE}. ${B2B_NOTICE}.` },
-  { q: "Mon site sera-t-il premier sur Google ?", a: "Aucune position n’est garantie. Un contenu précis sur votre métier, des réalisations réelles et une zone d’intervention claire donnent des informations utiles aux visiteurs. Le référencement se suit après publication, notamment avec Google Search Console." },
-  { q: "Par où commencer ?", a: "Ouvrez l’estimation ci-dessous, indiquez votre activité et votre objectif. Le parcours permet de préparer votre demande puis d’échanger sur le projet, avant de fixer son périmètre." },
 ];
 
 export default function ArtisanPage() {
@@ -170,7 +164,7 @@ export default function ArtisanPage() {
           </ul>
         </section>
 
-        <section>
+        <section id="faq" className="scroll-mt-24">
           <Eyebrow>Questions fréquentes</Eyebrow>
           <h2 className="mt-2 text-2xl font-semibold tracking-tight sm:text-3xl">Vos questions avant de créer un site</h2>
           <div className="mt-6 grid gap-4 md:grid-cols-2">

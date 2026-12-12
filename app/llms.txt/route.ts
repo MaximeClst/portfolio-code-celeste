@@ -14,6 +14,8 @@ import {
   VAT_NOTICE,
   B2B_NOTICE,
 } from "../_landing/home/offer";
+import { faq as artisanFaq } from "../creation-site-web-artisan-reunion/faq";
+import { faq as mobileFaq } from "../application-mobile-reunion/faq";
 
 // Résumé factuel pour les assistants IA (ChatGPT, Perplexity, Gemini…).
 // L'offre artisans est lue depuis app/_landing/home/offer.ts : aucune donnée en double.
@@ -68,6 +70,16 @@ function body() {
     "- Application complète : sur devis.",
     ...apps.map((a) => `- App cliente publiée : ${a.title} (${a.description}), ${a.stores} : ${a.url}`),
     "",
+    "## Questions fréquentes — site artisan",
+    "",
+    `Source : ${url("/creation-site-web-artisan-reunion")}#faq`,
+    "",
+    ...artisanFaq.flatMap((f) => [`### ${f.q}`, "", f.a, ""]),
+    "## Questions fréquentes — application mobile",
+    "",
+    `Source : ${url("/application-mobile-reunion")}#faq`,
+    "",
+    ...mobileFaq.flatMap((f) => [`### ${f.q}`, "", f.a, ""]),
     "## Pages principales",
     "",
     `- [Accueil](${url("/")}) : présentation, réalisations, offres et avis clients.`,

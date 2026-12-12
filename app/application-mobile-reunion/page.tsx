@@ -8,6 +8,7 @@ import { PageTopBar } from "../_landing/home/ContactCTA";
 import { apps } from "../_landing/home/data";
 import { AppCard } from "../_landing/home/Realisations";
 import { Eyebrow, HomeFooter } from "../_landing/home/Sections";
+import { faq, mvpMaintenance } from "./faq";
 import { QuoteButton } from "./QuoteButton";
 
 const path = "/application-mobile-reunion";
@@ -17,7 +18,7 @@ const baseMetadata = pageMetadata(title, description, path);
 
 // Offres du JSON-LD : mêmes montants que l'encadré « MVP mobile » ci-dessous (à modifier ensemble).
 const mvpFrom = 2000;
-const mvpMaintenance = 120;
+
 const serviceOffers = [
   {
     "@type": "Offer",
@@ -54,14 +55,6 @@ const brief = [
   { title: "Pour faire quoi ?", text: "Choisissez le parcours essentiel de la première version. Par exemple, pour une application de budget : ajouter une dépense puis consulter sa répartition." },
   { title: "Avec quel existant ?", text: "Signalez les maquettes, le site, les données ou les outils à connecter. Indiquez aussi si vous reprenez une application déjà développée." },
   { title: "Avec quelles contraintes ?", text: "Précisez les appareils visés, votre budget et votre date souhaitée. Les besoins comme les paiements, les notifications ou l’usage sans réseau se cadrent explicitement." },
-];
-
-// FAQ : uniquement des faits déjà publiés sur cette page (offre MVP, maintenance, devis, brief).
-const faq = [
-  { q: "Combien coûte une application mobile à La Réunion ?", a: `Le MVP mobile démarre à 2 000 €, avec une maintenance à ${mvpMaintenance} €/mois. Une application sur mesure est chiffrée sur devis, selon les profils d’utilisateurs, les parcours et les outils à connecter.` },
-  { q: "En combien de temps un MVP est-il livré ?", a: "L’offre MVP mobile est livrée en 7 jours. Le périmètre et le calendrier de votre projet sont cadrés ensemble au devis." },
-  { q: "L’application fonctionnera-t-elle sur iPhone et Android ?", a: "Oui. Je développe des applications mobiles iOS et Android, comme les apps clientes publiées sur les stores présentées sur cette page." },
-  { q: "Faut-il un cahier des charges pour demander un devis ?", a: "Non. Indiquez à qui s’adresse l’application, ce qu’elle doit permettre de faire, l’existant à connecter et vos contraintes : appareils visés, budget et date souhaitée. Le parcours d’estimation prépare notre échange." },
 ];
 
 export default function MobilePage() {
