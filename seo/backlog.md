@@ -162,3 +162,8 @@
 3. WEBANANAS publie 6 nouvelles réalisations (Cap ou pas cap 974, Laura Larivière, Mascarel Conciergerie, Roches Noires, Salty Agency, Zartist) : leur levier est le volume de preuves. Le nôtre reste d'étoffer SPS/VELORUN/Budget Copain (contenu mince) avec faits/captures de Maxime.
 4. Weekly restant : /seo technical, /seo local, /seo geo, 25 prompts IA (outil non connecté), chiffres GSC.
 5. Bas : og:image par page service (visuel à décider) ; en-têtes de sécurité (accord à demander). /noel : texte final après le 15/12. Prochain Weekly le 18/12.
+
+## Actualisation du 12 décembre
+1. ~~FAQ des pages service dans /llms.txt + ancre #faq artisan~~ — **fait le 12/12** (`6a6e474`), source unique `app/*/faq.ts`.
+2. **Indexation à demander** dès que Search Console est accessible : /application-mobile-reunion et /creation-site-web-artisan-reunion (reconnexion du compte /u/2 par Maxime).
+3. Bas : og:image par page service (visuel à décider) ; en-têtes de sécurité (accord à demander). /noel : texte final après le 15/12. Weekly le 18/12 (technical, local, geo, prompts IA).
