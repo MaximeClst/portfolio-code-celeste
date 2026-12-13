@@ -66,6 +66,8 @@ export default function ArtisanPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         "@context": "https://schema.org",
         "@type": "Service",
+        // @id stable : relié depuis le catalogue d'offres de l'Organization (accueil).
+        "@id": `${SiteConfig.prodUrl}${path}#service`,
         name: "Création de site web pour artisan à La Réunion",
         serviceType: "Création de site vitrine",
         url: `${SiteConfig.prodUrl}${path}`,

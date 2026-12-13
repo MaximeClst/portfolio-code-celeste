@@ -68,6 +68,8 @@ export default function MobilePage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         "@context": "https://schema.org",
         "@type": "Service",
+        // @id stable : relié depuis le catalogue d'offres de l'Organization (accueil).
+        "@id": `${SiteConfig.prodUrl}${path}#service`,
         name: "Développement d’application mobile à La Réunion",
         serviceType: "Développement d’applications mobiles",
         url: `${SiteConfig.prodUrl}${path}`,

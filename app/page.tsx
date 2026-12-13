@@ -68,6 +68,32 @@ export default function Home() {
             addressCountry: "RE",
           },
           areaServed: { "@type": "AdministrativeArea", name: "La Réunion" },
+          // Catalogue des services : renvoie aux entités Service des deux pages service
+          // (mêmes @id et mêmes noms que leur JSON-LD), sans prix ni promesse ajoutés.
+          hasOfferCatalog: {
+            "@type": "OfferCatalog",
+            name: "Services Code Celeste",
+            itemListElement: [
+              {
+                "@type": "Offer",
+                itemOffered: {
+                  "@type": "Service",
+                  "@id": `${SiteConfig.prodUrl}/creation-site-web-artisan-reunion#service`,
+                  name: "Création de site web pour artisan à La Réunion",
+                  url: `${SiteConfig.prodUrl}/creation-site-web-artisan-reunion`,
+                },
+              },
+              {
+                "@type": "Offer",
+                itemOffered: {
+                  "@type": "Service",
+                  "@id": `${SiteConfig.prodUrl}/application-mobile-reunion#service`,
+                  name: "Développement d’application mobile à La Réunion",
+                  url: `${SiteConfig.prodUrl}/application-mobile-reunion`,
+                },
+              },
+            ],
+          },
           sameAs: [
             "https://www.instagram.com/code_celeste/",
             "https://youtube.com/@maximeceleste",
