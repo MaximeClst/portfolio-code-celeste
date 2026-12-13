@@ -167,3 +167,8 @@
 1. ~~FAQ des pages service dans /llms.txt + ancre #faq artisan~~ — **fait le 12/12** (`6a6e474`), source unique `app/*/faq.ts`.
 2. **Indexation à demander** dès que Search Console est accessible : /application-mobile-reunion et /creation-site-web-artisan-reunion (reconnexion du compte /u/2 par Maxime).
 3. Bas : og:image par page service (visuel à décider) ; en-têtes de sécurité (accord à demander). /noel : texte final après le 15/12. Weekly le 18/12 (technical, local, geo, prompts IA).
+
+## Actualisation du 13 décembre
+1. ~~`@id` des Service + `hasOfferCatalog` de l'Organization~~ — **fait le 13/12** (`1f8b03d`).
+2. **Indexation à demander** dès que Search Console est accessible : accueil, /application-mobile-reunion, /creation-site-web-artisan-reunion (reconnexion du compte /u/2 par Maxime).
+3. Bas : og:image par page service (visuel à décider) ; en-têtes de sécurité (accord à demander). /noel : texte final après le 15/12. Weekly le 18/12 (technical, local, geo, prompts IA).
