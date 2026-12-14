@@ -1,4 +1,4 @@
-import { ArrowUpRight, ImageIcon } from "lucide-react";
+import { ArrowRight, ArrowUpRight, ImageIcon } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { ReactNode } from "react";
@@ -107,12 +107,16 @@ export function SideProjects() {
         au service de mes clients.
       </p>
       <ul className="mt-6 divide-y divide-border overflow-hidden rounded-2xl border border-border bg-card">
-        {sideProjects.map((p) => (
+        {sideProjects.map((p) => {
+          // Une étude de cas interne prime sur le lien vers le site du projet.
+          const Arrow = p.caseStudy ? ArrowRight : ArrowUpRight;
+          const linkProps = p.caseStudy
+            ? { href: p.caseStudy, "aria-label": `Voir le projet ${p.title}` }
+            : { href: p.url, target: "_blank", rel: "noopener noreferrer" };
+          return (
           <li key={p.title}>
             <a
-              href={p.url}
-              target="_blank"
-              rel="noopener noreferrer"
+              {...linkProps}
               className="flex items-center gap-4 p-4 transition-colors hover:bg-white/[.03]"
             >
               {p.icon ? (
@@ -128,10 +132,11 @@ export function SideProjects() {
                   {p.description}
                 </span>
               </span>
-              <ArrowUpRight className="size-4 text-muted-foreground" aria-hidden />
+              <Arrow className="size-4 text-muted-foreground" aria-hidden />
             </a>
           </li>
-        ))}
+          );
+        })}
       </ul>
     </section>
   );

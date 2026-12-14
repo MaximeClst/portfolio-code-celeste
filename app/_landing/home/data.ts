@@ -31,6 +31,8 @@ export type SideProject = {
   /** Icône de l'app ; sans icône, un pictogramme générique est affiché */
   icon?: string;
   url: string;
+  /** Étude de cas interne (/works/...), prioritaire sur le lien externe */
+  caseStudy?: string;
 };
 
 export const FEATURED_SITES = 6;
@@ -155,6 +157,7 @@ export const sideProjects: SideProject[] = [
     description: "Savoir enfin où part son argent · App Store",
     icon: "/adaptive-icon.png",
     url: "https://www.budgetcopain.com/",
+    caseStudy: "/works/budget-copain",
   },
   {
     title: "Snapflick",
