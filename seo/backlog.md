@@ -172,3 +172,8 @@
 1. ~~`@id` des Service + `hasOfferCatalog` de l'Organization~~ — **fait le 13/12** (`1f8b03d`).
 2. **Indexation à demander** dès que Search Console est accessible : accueil, /application-mobile-reunion, /creation-site-web-artisan-reunion (reconnexion du compte /u/2 par Maxime).
 3. Bas : og:image par page service (visuel à décider) ; en-têtes de sécurité (accord à demander). /noel : texte final après le 15/12. Weekly le 18/12 (technical, local, geo, prompts IA).
+
+## Actualisation du 14 décembre
+1. ~~Fiche Budget Copain quasi orpheline~~ — **fait le 14/12** (`f837856`) : liée depuis l'accueil et /works.
+2. **Indexation à demander** dès que Search Console est accessible : accueil, /works, /application-mobile-reunion, /creation-site-web-artisan-reunion (reconnexion du compte /u/2 par Maxime).
+3. Bas : og:image par page service (visuel à décider) ; en-têtes de sécurité (accord à demander). /noel : texte final après le 15/12 (noindex ou conservation). Weekly le 18/12 (technical, local, geo, prompts IA).
