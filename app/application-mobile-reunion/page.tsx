@@ -116,7 +116,7 @@ export default function MobilePage() {
           <aside aria-label="Offre MVP mobile" className="rounded-2xl border border-brand/50 bg-card p-6 sm:p-7">
             <div className="flex items-center justify-between gap-2">
               <p className="font-medium">MVP mobile</p>
-              <span className="rounded-full bg-brand/15 px-2.5 py-0.5 text-xs text-violet-300">Livré en 7 jours</span>
+              <span className="rounded-full bg-brand/15 px-2.5 py-0.5 text-xs text-violet-300">Livré en 1 mois</span>
             </div>
             <p className="mt-4 text-4xl font-semibold tracking-tight">2 000 €<span className="text-sm font-normal text-muted-foreground"> à partir de</span></p>
             <p className="mt-3 text-sm leading-relaxed text-muted-foreground">Une première application fonctionnelle pour tester votre marché avant d’investir davantage. Le périmètre et le calendrier sont cadrés ensemble au devis.</p>

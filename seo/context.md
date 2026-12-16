@@ -12,7 +12,7 @@ Initialisation : 2026-10-30 (Indian/Reunion). Dernière reconstruction de la car
 
 ## Sources et offres observées
 Sources : `app/_landing/Feature.tsx`, `Comparison.tsx`, page https://code-celeste.com/ consultée le 2026-10-30.
-- MVP iOS/Android : à partir de 2 000 €, livraison annoncée en 7 jours, maintenance 120 €/mois.
+- MVP iOS/Android : à partir de 2 000 €, livraison annoncée en 1 mois (7 jours avant le 16/12/2026 ; les sites web restent à 7 jours), maintenance 120 €/mois.
 - Application complète : sur devis.
 - Site vitrine : à partir de 1 000 €, maintenance 75 €/mois.
 - Maxime est l'interlocuteur ; contact public maxime@code-celeste.com (`site.config.ts`, Footer).
