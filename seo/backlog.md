@@ -177,3 +177,11 @@
 1. ~~Fiche Budget Copain quasi orpheline~~ — **fait le 14/12** (`f837856`) : liée depuis l'accueil et /works.
 2. **Indexation à demander** dès que Search Console est accessible : accueil, /works, /application-mobile-reunion, /creation-site-web-artisan-reunion (reconnexion du compte /u/2 par Maxime).
 3. Bas : og:image par page service (visuel à décider) ; en-têtes de sécurité (accord à demander). /noel : texte final après le 15/12 (noindex ou conservation). Weekly le 18/12 (technical, local, geo, prompts IA).
+
+## Actualisation du 17 décembre
+1. ~~Étoffer /application-mobile-reunion~~ — **fait le 17/12** (`fc230c8`). Ne pas reprendre cette page jeudi prochain ; mesurer l'effet d'abord.
+2. ~~Indexation à demander (accueil, /works, mobile, artisan)~~ — **demandée le 17/12**.
+3. **« prix site vitrine La Réunion »** : absent des 20 premiers, aucune page dédiée. Page à créer si Maxime donne son accord (décision du 3/11).
+4. **« création site internet La Réunion »** : absent des 20 premiers, aucune page ne la vise clairement (l'accueil vise web + applications). À travailler jeudi 24/12 si la page prix n'est pas autorisée.
+5. « développeur web la réunion » : résultats dominés par des offres d'emploi ; proposer de la remplacer au Monthly.
+6. Lundi 21/12 : Weekly (technical, local, geo, hors-site.md), relevé treg si crédit rechargé, URL en 404 vue dans Search Console à identifier. /noel : texte final après le 15/12.
