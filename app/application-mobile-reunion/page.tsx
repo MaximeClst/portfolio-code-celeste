@@ -12,7 +12,7 @@ import { faq, mvpMaintenance } from "./faq";
 import { QuoteButton } from "./QuoteButton";
 
 const path = "/application-mobile-reunion";
-const title = "Application mobile à La Réunion | Code Celeste";
+const title = "Développement d’application mobile La Réunion | Code Celeste";
 const description = "Développement d’applications iOS et Android à La Réunion avec Maxime. MVP dès 2 000 € ou application sur mesure : découvrez les projets et préparez votre devis.";
 const baseMetadata = pageMetadata(title, description, path);
 
@@ -55,6 +55,20 @@ const brief = [
   { title: "Pour faire quoi ?", text: "Choisissez le parcours essentiel de la première version. Par exemple, pour une application de budget : ajouter une dépense puis consulter sa répartition." },
   { title: "Avec quel existant ?", text: "Signalez les maquettes, le site, les données ou les outils à connecter. Indiquez aussi si vous reprenez une application déjà développée." },
   { title: "Avec quelles contraintes ?", text: "Précisez les appareils visés, votre budget et votre date souhaitée. Les besoins comme les paiements, les notifications ou l’usage sans réseau se cadrent explicitement." },
+];
+
+// Faits repris des fiches App Store des deux apps (consultées le 17/12/2026).
+const clientUses = [
+  { title: "Z’Happyro : réserver une sortie à La Réunion", text: "L’application réunit le calendrier des soirées et activités Z’Happyro sur l’île : date, lieu, tarif et places disponibles pour chaque événement. On s’y inscrit, on enregistre ses favoris et on retrouve ses prochaines sorties dans son espace personnel." },
+  { title: "Pitona : préparer un séjour sportif", text: "L’application part de la destination, de la discipline, du niveau, des dates et du budget. Elle présente des parcours de course à pied, de trail et de vélo avec leur tracé, compare des hébergements et permet d’envoyer une demande de séjour, sans compte obligatoire." },
+];
+
+// Même méthode que la section « Comment on travaille » de l'accueil, appliquée au mobile.
+const steps = [
+  { title: "Appel de 15 min", text: "On parle de votre activité, des personnes qui utiliseront l’application et du besoin à couvrir." },
+  { title: "Devis clair", text: "Nous cadrons ensemble le périmètre de la première version, son prix et son calendrier." },
+  { title: "Création", text: "Vous voyez l’avancement à chaque étape du développement." },
+  { title: "En ligne et suivi", text: `Je reste joignable après la mise en ligne. La maintenance d’un MVP est à ${mvpMaintenance} €/mois.` },
 ];
 
 export default function MobilePage() {
@@ -133,6 +147,14 @@ export default function MobilePage() {
           <div className="mt-6 grid gap-4 sm:grid-cols-2">
             {apps.map((a) => <AppCard key={a.title} app={a} />)}
           </div>
+          <div className="mt-8 grid gap-6 sm:grid-cols-2 sm:gap-4">
+            {clientUses.map((u) => (
+              <div key={u.title} className="sm:px-4">
+                <h3 className="font-medium">{u.title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{u.text}</p>
+              </div>
+            ))}
+          </div>
         </section>
 
         <section>
@@ -166,6 +188,20 @@ export default function MobilePage() {
             <div className="rounded-2xl border border-border bg-card p-6"><h3 className="font-medium">Tester un premier usage</h3><p className="mt-2 text-sm leading-relaxed text-muted-foreground">Le MVP concentre la première version sur le parcours indispensable pour éprouver votre idée. Listez ce qui permet réellement de faire ce test, puis ce qui peut attendre les retours. L’offre démarre à 2 000 €, avec une maintenance à 120 €/mois.</p></div>
             <div className="rounded-2xl border border-border bg-card p-6"><h3 className="font-medium">Construire un besoin plus complet</h3><p className="mt-2 text-sm leading-relaxed text-muted-foreground">L’application mobile sur mesure est chiffrée sur devis. Décrivez les différents profils d’utilisateurs, les parcours et les outils à connecter : ces éléments permettent de définir le travail à prévoir et son calendrier.</p></div>
           </div>
+        </section>
+
+        <section id="methode" className="scroll-mt-24">
+          <Eyebrow>Comment on travaille</Eyebrow>
+          <h2 className="mt-2 text-2xl font-semibold tracking-tight sm:text-3xl">Les étapes du développement de votre application</h2>
+          <ol className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {steps.map((s, i) => (
+              <li key={s.title} className="rounded-2xl border border-border bg-card p-5">
+                <span aria-hidden className="text-sm font-medium text-violet-300">{i + 1}</span>
+                <h3 className="mt-2 font-medium">{s.title}</h3>
+                <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">{s.text}</p>
+              </li>
+            ))}
+          </ol>
         </section>
 
         <section>

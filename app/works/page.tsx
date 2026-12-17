@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 import { pageMetadata } from "@/lib/seo";
 import { SiteConfig } from "@/site.config";
 import { ContactCTA, PageTopBar } from "../_landing/home/ContactCTA";
@@ -85,6 +87,7 @@ export default function WorksPage() {
               <AppCard key={a.title} app={a} />
             ))}
           </div>
+          <p className="mt-5 text-sm"><Link href="/application-mobile-reunion" className="text-violet-300 hover:text-foreground">Développement d’application mobile à La Réunion : prix, étapes et FAQ</Link></p>
         </section>
 
         <SideProjects />

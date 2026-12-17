@@ -84,7 +84,7 @@ function body() {
     "",
     `- [Accueil](${url("/")}) : présentation, réalisations, offres et avis clients.`,
     `- [Création de site web artisan à La Réunion](${url("/creation-site-web-artisan-reunion")}) : offre détaillée, exemple SCMOI, FAQ.`,
-    `- [Application mobile à La Réunion](${url("/application-mobile-reunion")}) : MVP et applications sur mesure, exemples Budget Copain et Mossly.`,
+    `- [Développement d’application mobile à La Réunion](${url("/application-mobile-reunion")}) : MVP et applications sur mesure, étapes, FAQ, apps clientes Z'Happyro et Pitona, exemples Budget Copain et Mossly.`,
     `- [Réalisations](${url("/works")}) : portfolio des projets clients.`,
     `- [Smart Power System](${url("/works/smart-power-system")}) : site d'une équipe de coachs sportifs.`,
     `- [VELORUN Festival](${url("/works/velorun-festival")}) : site du festival à La Réunion (présentation, parcours, informations pratiques).`,
