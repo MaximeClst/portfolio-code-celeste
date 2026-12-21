@@ -1,0 +1,836 @@
+{
+  "base": "https://code-celeste.com",
+  "sitemap_urls": [
+    "/",
+    "/works",
+    "/creation-site-web-artisan-reunion",
+    "/application-mobile-reunion",
+    "/works/smart-power-system",
+    "/works/velorun-festival",
+    "/works/budget-copain",
+    "/mentions-legales",
+    "/politique-de-confidentialite"
+  ],
+  "pages": [
+    {
+      "path": "/",
+      "status": 200,
+      "final_url": "https://code-celeste.com/",
+      "seconds": 0.95,
+      "title": "Sites web et applications à La Réunion | Code Celeste",
+      "description": "Création de sites web et applications mobiles à La Réunion avec Maxime, développeur indépendant. Découvrez les réalisations et demandez une estimation.",
+      "canonical": [
+        "https://code-celeste.com"
+      ],
+      "robots": null,
+      "h1": [
+        "Maxime Céleste"
+      ],
+      "links": [
+        "/",
+        "#realisations",
+        "#offres",
+        "#avis",
+        "#contact",
+        "https://www.instagram.com/code_celeste/",
+        "https://youtube.com/@maximeceleste",
+        "https://x.com/maxime_clst",
+        "https://www.scmoi.re/",
+        "https://l2kj-services.re/",
+        "https://www.o-milles-deco.re/",
+        "/works/smart-power-system",
+        "https://elagage-pei.re/",
+        "https://rsbatiment.re/",
+        "/works",
+        "https://www.scmoi.re/",
+        "/creation-site-web-artisan-reunion",
+        "/application-mobile-reunion",
+        "https://apps.apple.com/fr/app/mossly/id6783483520",
+        "/works/budget-copain",
+        "https://snapflick.dev/",
+        "/creation-site-web-artisan-reunion",
+        "/application-mobile-reunion",
+        "mailto:maxime@code-celeste.com",
+        "/mentions-legales",
+        "/politique-de-confidentialite"
+      ],
+      "ids": [
+        "realisations",
+        "garanties",
+        "offres",
+        "avis",
+        "methode",
+        "contact",
+        "_R_"
+      ],
+      "meta": {
+        "": "",
+        "viewport": "width=device-width, initial-scale=1",
+        "next-size-adjust": "",
+        "description": "Création de sites web et applications mobiles à La Réunion avec Maxime, développeur indépendant. Découvrez les réalisations et demandez une estimation.",
+        "og:title": "Sites web et applications à La Réunion | Code Celeste",
+        "og:description": "Création de sites web et applications mobiles à La Réunion avec Maxime, développeur indépendant. Découvrez les réalisations et demandez une estimation.",
+        "og:url": "https://code-celeste.com",
+        "og:site_name": "Code Celeste",
+        "og:locale": "fr_FR",
+        "og:image": "https://code-celeste.com/social/code-celeste-logo-v2.png",
+        "og:image:width": "512",
+        "og:image:height": "512",
+        "og:image:type": "image/png",
+        "og:image:alt": "Logo Code Celeste",
+        "og:type": "website",
+        "twitter:card": "summary",
+        "twitter:title": "Sites web et applications à La Réunion | Code Celeste",
+        "twitter:description": "Création de sites web et applications mobiles à La Réunion avec Maxime, développeur indépendant. Découvrez les réalisations et demandez une estimation.",
+        "twitter:image": "https://code-celeste.com/social/code-celeste-logo-v2.png",
+        "twitter:image:alt": "Logo Code Celeste"
+      },
+      "server_text_chars": 12102
+    },
+    {
+      "path": "/works",
+      "status": 200,
+      "final_url": "https://code-celeste.com/works",
+      "seconds": 0.96,
+      "title": "Réalisations web et mobiles | Code Celeste, La Réunion",
+      "description": "Sites web et applications mobiles réalisés à La Réunion par Code Celeste : SCMOI, L2KJ Services, O'Milles Déco, Smart Power System, Z'Happyro…",
+      "canonical": [
+        "https://code-celeste.com/works"
+      ],
+      "robots": null,
+      "h1": [
+        "Toutes mes réalisations"
+      ],
+      "links": [
+        "/",
+        "https://www.scmoi.re/",
+        "https://l2kj-services.re/",
+        "https://www.o-milles-deco.re/",
+        "/works/smart-power-system",
+        "https://elagage-pei.re/",
+        "https://rsbatiment.re/",
+        "https://www.pap-ld.re/",
+        "https://www.sm-design.re/",
+        "https://chandelle-emeraude.fr/",
+        "https://anthonyceleste-coaching.re/",
+        "/works/velorun-festival",
+        "https://runcrea-ink.vercel.app/",
+        "https://apps.apple.com/fr/app/zhappyro/id6795792875",
+        "https://apps.apple.com/fr/app/pitona/id6794382877",
+        "/application-mobile-reunion",
+        "https://apps.apple.com/fr/app/mossly/id6783483520",
+        "/works/budget-copain",
+        "https://snapflick.dev/",
+        "/creation-site-web-artisan-reunion",
+        "/application-mobile-reunion",
+        "mailto:maxime@code-celeste.com",
+        "/mentions-legales",
+        "/politique-de-confidentialite"
+      ],
+      "ids": [
+        "contact",
+        "_R_"
+      ],
+      "meta": {
+        "": "",
+        "viewport": "width=device-width, initial-scale=1",
+        "next-size-adjust": "",
+        "description": "Sites web et applications mobiles réalisés à La Réunion par Code Celeste : SCMOI, L2KJ Services, O'Milles Déco, Smart Power System, Z'Happyro…",
+        "og:title": "Réalisations web et mobiles | Code Celeste, La Réunion",
+        "og:description": "Sites web et applications mobiles réalisés à La Réunion par Code Celeste : SCMOI, L2KJ Services, O'Milles Déco, Smart Power System, Z'Happyro…",
+        "og:url": "https://code-celeste.com/works",
+        "og:site_name": "Code Celeste",
+        "og:locale": "fr_FR",
+        "og:image": "https://code-celeste.com/social/code-celeste-logo-v2.png",
+        "og:image:width": "512",
+        "og:image:height": "512",
+        "og:image:type": "image/png",
+        "og:image:alt": "Logo Code Celeste",
+        "og:type": "website",
+        "twitter:card": "summary",
+        "twitter:title": "Réalisations web et mobiles | Code Celeste, La Réunion",
+        "twitter:description": "Sites web et applications mobiles réalisés à La Réunion par Code Celeste : SCMOI, L2KJ Services, O'Milles Déco, Smart Power System, Z'Happyro…",
+        "twitter:image": "https://code-celeste.com/social/code-celeste-logo-v2.png",
+        "twitter:image:alt": "Logo Code Celeste"
+      },
+      "server_text_chars": 1640
+    },
+    {
+      "path": "/creation-site-web-artisan-reunion",
+      "status": 200,
+      "final_url": "https://code-celeste.com/creation-site-web-artisan-reunion",
+      "seconds": 1.02,
+      "title": "Création de site web artisan à La Réunion | Code Celeste",
+      "description": "Site vitrine pour artisan à La Réunion : 1 000 € prix fixe ou 169 €/mois sans avance, maquette offerte, en ligne en 7 jours. Découvrez le projet SCMOI.",
+      "canonical": [
+        "https://code-celeste.com/creation-site-web-artisan-reunion"
+      ],
+      "robots": null,
+      "h1": [
+        "Création de site web pour artisan à La Réunion"
+      ],
+      "links": [
+        "/",
+        "/",
+        "#realisations",
+        "#offres",
+        "https://www.scmoi.re/",
+        "https://www.scmoi.re/",
+        "https://l2kj-services.re/",
+        "https://www.o-milles-deco.re/",
+        "https://elagage-pei.re/",
+        "https://rsbatiment.re/",
+        "https://www.pap-ld.re/",
+        "/works",
+        "/creation-site-web-artisan-reunion",
+        "/application-mobile-reunion",
+        "mailto:maxime@code-celeste.com",
+        "/mentions-legales",
+        "/politique-de-confidentialite"
+      ],
+      "ids": [
+        "realisations",
+        "garanties",
+        "offres",
+        "avis",
+        "faq",
+        "_R_"
+      ],
+      "meta": {
+        "": "",
+        "viewport": "width=device-width, initial-scale=1",
+        "next-size-adjust": "",
+        "description": "Site vitrine pour artisan à La Réunion : 1 000 € prix fixe ou 169 €/mois sans avance, maquette offerte, en ligne en 7 jours. Découvrez le projet SCMOI.",
+        "og:title": "Création de site web artisan à La Réunion | Code Celeste",
+        "og:description": "Site vitrine pour artisan à La Réunion : 1 000 € prix fixe ou 169 €/mois sans avance, maquette offerte, en ligne en 7 jours. Découvrez le projet SCMOI.",
+        "og:url": "https://code-celeste.com/creation-site-web-artisan-reunion",
+        "og:site_name": "Code Celeste",
+        "og:locale": "fr_FR",
+        "og:image": "https://code-celeste.com/social/code-celeste-logo-v2.png",
+        "og:image:width": "512",
+        "og:image:height": "512",
+        "og:image:alt": "Logo Code Celeste",
+        "og:type": "website",
+        "twitter:card": "summary",
+        "twitter:title": "Création de site web artisan à La Réunion | Code Celeste",
+        "twitter:description": "Site vitrine pour artisan à La Réunion : 1 000 € prix fixe ou 169 €/mois sans avance, maquette offerte, en ligne en 7 jours. Découvrez le projet SCMOI.",
+        "twitter:image": "https://code-celeste.com/social/code-celeste-logo-v2.png"
+      },
+      "server_text_chars": 14088
+    },
+    {
+      "path": "/application-mobile-reunion",
+      "status": 200,
+      "final_url": "https://code-celeste.com/application-mobile-reunion",
+      "seconds": 1.04,
+      "title": "Développement d’application mobile La Réunion | Code Celeste",
+      "description": "Développement d’applications iOS et Android à La Réunion avec Maxime. MVP dès 2 000 € ou application sur mesure : découvrez les projets et préparez votre devis.",
+      "canonical": [
+        "https://code-celeste.com/application-mobile-reunion"
+      ],
+      "robots": null,
+      "h1": [
+        "Développement d’application mobile à La Réunion"
+      ],
+      "links": [
+        "/",
+        "/",
+        "#projets-mobiles",
+        "/#offres",
+        "https://apps.apple.com/fr/app/zhappyro/id6795792875",
+        "https://apps.apple.com/fr/app/pitona/id6794382877",
+        "/works/budget-copain",
+        "https://www.budgetcopain.com/",
+        "https://apps.apple.com/fr/app/mossly/id6783483520",
+        "/creation-site-web-artisan-reunion",
+        "/application-mobile-reunion",
+        "mailto:maxime@code-celeste.com",
+        "/mentions-legales",
+        "/politique-de-confidentialite"
+      ],
+      "ids": [
+        "projets-mobiles",
+        "methode",
+        "faq",
+        "_R_"
+      ],
+      "meta": {
+        "": "",
+        "viewport": "width=device-width, initial-scale=1",
+        "next-size-adjust": "",
+        "description": "Développement d’applications iOS et Android à La Réunion avec Maxime. MVP dès 2 000 € ou application sur mesure : découvrez les projets et préparez votre devis.",
+        "og:title": "Développement d’application mobile La Réunion | Code Celeste",
+        "og:description": "Développement d’applications iOS et Android à La Réunion avec Maxime. MVP dès 2 000 € ou application sur mesure : découvrez les projets et préparez votre devis.",
+        "og:url": "https://code-celeste.com/application-mobile-reunion",
+        "og:site_name": "Code Celeste",
+        "og:locale": "fr_FR",
+        "og:image": "https://code-celeste.com/social/code-celeste-logo-v2.png",
+        "og:image:width": "512",
+        "og:image:height": "512",
+        "og:image:alt": "Logo Code Celeste",
+        "og:type": "website",
+        "twitter:card": "summary",
+        "twitter:title": "Développement d’application mobile La Réunion | Code Celeste",
+        "twitter:description": "Développement d’applications iOS et Android à La Réunion avec Maxime. MVP dès 2 000 € ou application sur mesure : découvrez les projets et préparez votre devis.",
+        "twitter:image": "https://code-celeste.com/social/code-celeste-logo-v2.png"
+      },
+      "server_text_chars": 6021
+    },
+    {
+      "path": "/works/smart-power-system",
+      "status": 200,
+      "final_url": "https://code-celeste.com/works/smart-power-system",
+      "seconds": 0.93,
+      "title": "Site Smart Power System | Réalisation Code Celeste",
+      "description": "Site vitrine réalisé par Code Celeste pour Smart Power System, une équipe de coachs sportifs spécialisés en force athlétique et coaching en ligne.",
+      "canonical": [
+        "https://code-celeste.com/works/smart-power-system"
+      ],
+      "robots": null,
+      "h1": [
+        "Smart Power System"
+      ],
+      "links": [
+        "/",
+        "/#realisations",
+        "/works",
+        "/#offres",
+        "/#contact",
+        "/#realisations",
+        "/works",
+        "/#offres",
+        "/#contact",
+        "/",
+        "/works",
+        "https://smart-power-system.fr",
+        "/creation-site-web-artisan-reunion",
+        "https://x.com/maxime_clst",
+        "https://www.linkedin.com/in/code-celeste/",
+        "mailto:maxime@code-celeste.com",
+        "/application-mobile-reunion",
+        "/creation-site-web-artisan-reunion",
+        "/mentions-legales"
+      ],
+      "ids": [
+        "filter0_f_2013_9",
+        "paint0_linear_2013_9",
+        "paint1_linear_2013_9",
+        "clip0_2013_9",
+        "_R_"
+      ],
+      "meta": {
+        "": "",
+        "viewport": "width=device-width, initial-scale=1",
+        "next-size-adjust": "",
+        "description": "Site vitrine réalisé par Code Celeste pour Smart Power System, une équipe de coachs sportifs spécialisés en force athlétique et coaching en ligne.",
+        "og:title": "Site Smart Power System | Réalisation Code Celeste",
+        "og:description": "Site vitrine réalisé par Code Celeste pour Smart Power System, une équipe de coachs sportifs spécialisés en force athlétique et coaching en ligne.",
+        "og:url": "https://code-celeste.com/works/smart-power-system",
+        "og:site_name": "Code Celeste",
+        "og:locale": "fr_FR",
+        "og:image": "https://code-celeste.com/social/code-celeste-logo-v2.png",
+        "og:image:width": "512",
+        "og:image:height": "512",
+        "og:image:type": "image/png",
+        "og:image:alt": "Logo Code Celeste",
+        "og:type": "website",
+        "twitter:card": "summary",
+        "twitter:title": "Site Smart Power System | Réalisation Code Celeste",
+        "twitter:description": "Site vitrine réalisé par Code Celeste pour Smart Power System, une équipe de coachs sportifs spécialisés en force athlétique et coaching en ligne.",
+        "twitter:image": "https://code-celeste.com/social/code-celeste-logo-v2.png",
+        "twitter:image:alt": "Logo Code Celeste"
+      },
+      "server_text_chars": 1167
+    },
+    {
+      "path": "/works/velorun-festival",
+      "status": 200,
+      "final_url": "https://code-celeste.com/works/velorun-festival",
+      "seconds": 0.92,
+      "title": "Site VELORUN Festival | Réalisation Code Celeste",
+      "description": "Découvrez le site du VELORUN Festival à La Réunion réalisé par Code Celeste : présentation de l’événement, parcours et informations pratiques.",
+      "canonical": [
+        "https://code-celeste.com/works/velorun-festival"
+      ],
+      "robots": null,
+      "h1": [
+        "VELORUN Festival"
+      ],
+      "links": [
+        "/",
+        "/#realisations",
+        "/works",
+        "/#offres",
+        "/#contact",
+        "/#realisations",
+        "/works",
+        "/#offres",
+        "/#contact",
+        "/",
+        "/works",
+        "https://velorunfestival.re",
+        "/creation-site-web-artisan-reunion",
+        "https://x.com/maxime_clst",
+        "https://www.linkedin.com/in/code-celeste/",
+        "mailto:maxime@code-celeste.com",
+        "/application-mobile-reunion",
+        "/creation-site-web-artisan-reunion",
+        "/mentions-legales"
+      ],
+      "ids": [
+        "filter0_f_2013_9",
+        "paint0_linear_2013_9",
+        "paint1_linear_2013_9",
+        "clip0_2013_9",
+        "_R_"
+      ],
+      "meta": {
+        "": "",
+        "viewport": "width=device-width, initial-scale=1",
+        "next-size-adjust": "",
+        "description": "Découvrez le site du VELORUN Festival à La Réunion réalisé par Code Celeste : présentation de l’événement, parcours et informations pratiques.",
+        "og:title": "Site VELORUN Festival | Réalisation Code Celeste",
+        "og:description": "Découvrez le site du VELORUN Festival à La Réunion réalisé par Code Celeste : présentation de l’événement, parcours et informations pratiques.",
+        "og:url": "https://code-celeste.com/works/velorun-festival",
+        "og:site_name": "Code Celeste",
+        "og:locale": "fr_FR",
+        "og:image": "https://code-celeste.com/social/code-celeste-logo-v2.png",
+        "og:image:width": "512",
+        "og:image:height": "512",
+        "og:image:type": "image/png",
+        "og:image:alt": "Logo Code Celeste",
+        "og:type": "website",
+        "twitter:card": "summary",
+        "twitter:title": "Site VELORUN Festival | Réalisation Code Celeste",
+        "twitter:description": "Découvrez le site du VELORUN Festival à La Réunion réalisé par Code Celeste : présentation de l’événement, parcours et informations pratiques.",
+        "twitter:image": "https://code-celeste.com/social/code-celeste-logo-v2.png",
+        "twitter:image:alt": "Logo Code Celeste"
+      },
+      "server_text_chars": 1181
+    },
+    {
+      "path": "/works/budget-copain",
+      "status": 200,
+      "final_url": "https://code-celeste.com/works/budget-copain",
+      "seconds": 0.62,
+      "title": "Application Budget Copain | Réalisation Code Celeste",
+      "description": "Découvrez Budget Copain, application mobile de gestion de budget développée par Code Celeste avec React Native et Expo.",
+      "canonical": [
+        "https://code-celeste.com/works/budget-copain"
+      ],
+      "robots": null,
+      "h1": [
+        "Budget Copain"
+      ],
+      "links": [
+        "/",
+        "/#realisations",
+        "/works",
+        "/#offres",
+        "/#contact",
+        "/#realisations",
+        "/works",
+        "/#offres",
+        "/#contact",
+        "/",
+        "/works",
+        "https://www.budgetcopain.com/",
+        "/application-mobile-reunion",
+        "https://x.com/maxime_clst",
+        "https://www.linkedin.com/in/code-celeste/",
+        "mailto:maxime@code-celeste.com",
+        "/application-mobile-reunion",
+        "/creation-site-web-artisan-reunion",
+        "/mentions-legales"
+      ],
+      "ids": [
+        "filter0_f_2013_9",
+        "paint0_linear_2013_9",
+        "paint1_linear_2013_9",
+        "clip0_2013_9",
+        "_R_"
+      ],
+      "meta": {
+        "": "",
+        "viewport": "width=device-width, initial-scale=1",
+        "next-size-adjust": "",
+        "description": "Découvrez Budget Copain, application mobile de gestion de budget développée par Code Celeste avec React Native et Expo.",
+        "og:title": "Application Budget Copain | Réalisation Code Celeste",
+        "og:description": "Découvrez Budget Copain, application mobile de gestion de budget développée par Code Celeste avec React Native et Expo.",
+        "og:url": "https://code-celeste.com/works/budget-copain",
+        "og:site_name": "Code Celeste",
+        "og:locale": "fr_FR",
+        "og:image": "https://code-celeste.com/social/code-celeste-logo-v2.png",
+        "og:image:width": "512",
+        "og:image:height": "512",
+        "og:image:type": "image/png",
+        "og:image:alt": "Logo Code Celeste",
+        "og:type": "website",
+        "twitter:card": "summary",
+        "twitter:title": "Application Budget Copain | Réalisation Code Celeste",
+        "twitter:description": "Découvrez Budget Copain, application mobile de gestion de budget développée par Code Celeste avec React Native et Expo.",
+        "twitter:image": "https://code-celeste.com/social/code-celeste-logo-v2.png",
+        "twitter:image:alt": "Logo Code Celeste"
+      },
+      "server_text_chars": 1348
+    },
+    {
+      "path": "/mentions-legales",
+      "status": 200,
+      "final_url": "https://code-celeste.com/mentions-legales",
+      "seconds": 0.54,
+      "title": "Mentions légales | Code Celeste",
+      "description": "Mentions légales du site code-celeste.com : éditeur, hébergeur, propriété intellectuelle et données personnelles.",
+      "canonical": [
+        "https://code-celeste.com/mentions-legales"
+      ],
+      "robots": null,
+      "h1": [
+        "Mentions légales"
+      ],
+      "links": [
+        "/",
+        "tel:+262693651405",
+        "mailto:maxime@code-celeste.com",
+        "https://vercel.com",
+        "/politique-de-confidentialite",
+        "mailto:maxime@code-celeste.com",
+        "/creation-site-web-artisan-reunion",
+        "/application-mobile-reunion",
+        "mailto:maxime@code-celeste.com",
+        "/mentions-legales",
+        "/politique-de-confidentialite"
+      ],
+      "ids": [
+        "_R_"
+      ],
+      "meta": {
+        "": "",
+        "viewport": "width=device-width, initial-scale=1",
+        "next-size-adjust": "",
+        "description": "Mentions légales du site code-celeste.com : éditeur, hébergeur, propriété intellectuelle et données personnelles.",
+        "og:title": "Mentions légales | Code Celeste",
+        "og:description": "Mentions légales du site code-celeste.com : éditeur, hébergeur, propriété intellectuelle et données personnelles.",
+        "og:url": "https://code-celeste.com/mentions-legales",
+        "og:site_name": "Code Celeste",
+        "og:locale": "fr_FR",
+        "og:image": "https://code-celeste.com/social/code-celeste-logo-v2.png",
+        "og:image:width": "512",
+        "og:image:height": "512",
+        "og:image:type": "image/png",
+        "og:image:alt": "Logo Code Celeste",
+        "og:type": "website",
+        "twitter:card": "summary",
+        "twitter:title": "Mentions légales | Code Celeste",
+        "twitter:description": "Mentions légales du site code-celeste.com : éditeur, hébergeur, propriété intellectuelle et données personnelles.",
+        "twitter:image": "https://code-celeste.com/social/code-celeste-logo-v2.png",
+        "twitter:image:alt": "Logo Code Celeste"
+      },
+      "server_text_chars": 1930
+    },
+    {
+      "path": "/politique-de-confidentialite",
+      "status": 200,
+      "final_url": "https://code-celeste.com/politique-de-confidentialite",
+      "seconds": 0.62,
+      "title": "Politique de confidentialité | Code Celeste",
+      "description": "Comment Code Celeste utilise les données transmises par le formulaire de devis et la prise de rendez-vous, et comment gérer les cookies.",
+      "canonical": [
+        "https://code-celeste.com/politique-de-confidentialite"
+      ],
+      "robots": null,
+      "h1": [
+        "Politique de confidentialité"
+      ],
+      "links": [
+        "/",
+        "mailto:maxime@code-celeste.com",
+        "/mentions-legales",
+        "mailto:maxime@code-celeste.com",
+        "https://www.cnil.fr/fr/plaintes",
+        "/noel",
+        "/creation-site-web-artisan-reunion",
+        "/application-mobile-reunion",
+        "mailto:maxime@code-celeste.com",
+        "/mentions-legales",
+        "/politique-de-confidentialite"
+      ],
+      "ids": [
+        "cookies",
+        "_R_"
+      ],
+      "meta": {
+        "": "",
+        "viewport": "width=device-width, initial-scale=1",
+        "next-size-adjust": "",
+        "description": "Comment Code Celeste utilise les données transmises par le formulaire de devis et la prise de rendez-vous, et comment gérer les cookies.",
+        "og:title": "Politique de confidentialité | Code Celeste",
+        "og:description": "Comment Code Celeste utilise les données transmises par le formulaire de devis et la prise de rendez-vous, et comment gérer les cookies.",
+        "og:url": "https://code-celeste.com/politique-de-confidentialite",
+        "og:site_name": "Code Celeste",
+        "og:locale": "fr_FR",
+        "og:image": "https://code-celeste.com/social/code-celeste-logo-v2.png",
+        "og:image:width": "512",
+        "og:image:height": "512",
+        "og:image:type": "image/png",
+        "og:image:alt": "Logo Code Celeste",
+        "og:type": "website",
+        "twitter:card": "summary",
+        "twitter:title": "Politique de confidentialité | Code Celeste",
+        "twitter:description": "Comment Code Celeste utilise les données transmises par le formulaire de devis et la prise de rendez-vous, et comment gérer les cookies.",
+        "twitter:image": "https://code-celeste.com/social/code-celeste-logo-v2.png",
+        "twitter:image:alt": "Logo Code Celeste"
+      },
+      "server_text_chars": 4424
+    },
+    {
+      "path": "/ads",
+      "status": 200,
+      "final_url": "https://code-celeste.com/ads",
+      "seconds": 0.78,
+      "title": "Votre site artisan à La Réunion | Code Celeste",
+      "description": "Découvrez une page personnalisée pour votre entreprise à La Réunion et échangez avec Maxime sur votre projet de site web.",
+      "canonical": [
+        "https://code-celeste.com/ads"
+      ],
+      "robots": null,
+      "h1": [
+        "Avant d'acheter un site, voyez-le."
+      ],
+      "links": [
+        "mailto:maxime@code-celeste.com",
+        "https://x.com/maxime_clst",
+        "https://www.linkedin.com/in/code-celeste/",
+        "https://code-celeste.com/mentions-legales",
+        "https://code-celeste.com/politique-de-confidentialite"
+      ],
+      "ids": [
+        "ccBg",
+        "ccBorder",
+        "ccBlur",
+        "offres",
+        "avis",
+        "ccBg",
+        "ccBorder",
+        "ccBlur",
+        "_R_"
+      ],
+      "meta": {
+        "": "",
+        "viewport": "width=device-width, initial-scale=1",
+        "next-size-adjust": "",
+        "description": "Découvrez une page personnalisée pour votre entreprise à La Réunion et échangez avec Maxime sur votre projet de site web.",
+        "og:title": "Votre site artisan à La Réunion | Code Celeste",
+        "og:description": "Découvrez une page personnalisée pour votre entreprise à La Réunion et échangez avec Maxime sur votre projet de site web.",
+        "og:url": "https://code-celeste.com/ads",
+        "og:site_name": "Code Celeste",
+        "og:locale": "fr_FR",
+        "og:image": "https://code-celeste.com/social/code-celeste-logo-v2.png",
+        "og:image:width": "512",
+        "og:image:height": "512",
+        "og:image:type": "image/png",
+        "og:image:alt": "Logo Code Celeste",
+        "og:type": "website",
+        "twitter:card": "summary",
+        "twitter:title": "Votre site artisan à La Réunion | Code Celeste",
+        "twitter:description": "Découvrez une page personnalisée pour votre entreprise à La Réunion et échangez avec Maxime sur votre projet de site web.",
+        "twitter:image": "https://code-celeste.com/social/code-celeste-logo-v2.png",
+        "twitter:image:alt": "Logo Code Celeste"
+      },
+      "server_text_chars": 14541
+    },
+    {
+      "path": "/confirmation",
+      "status": 200,
+      "final_url": "https://code-celeste.com/confirmation",
+      "seconds": 0.86,
+      "title": "Rendez-vous confirmé — Code Celeste",
+      "description": "Votre appel découverte avec Maxime est réservé.",
+      "canonical": [],
+      "robots": "noindex, nofollow",
+      "h1": [
+        "Votre appel est réservé"
+      ],
+      "links": [
+        "/",
+        "/"
+      ],
+      "ids": [
+        "filter0_f_2013_9",
+        "paint0_linear_2013_9",
+        "paint1_linear_2013_9",
+        "clip0_2013_9",
+        "_R_"
+      ],
+      "meta": {
+        "": "",
+        "viewport": "width=device-width, initial-scale=1",
+        "next-size-adjust": "",
+        "description": "Votre appel découverte avec Maxime est réservé.",
+        "robots": "noindex, nofollow"
+      },
+      "server_text_chars": 518
+    },
+    {
+      "path": "/robots.txt",
+      "status": 200,
+      "final_url": "https://code-celeste.com/robots.txt",
+      "seconds": 0.59,
+      "title": "",
+      "description": null,
+      "canonical": [],
+      "robots": null,
+      "h1": [],
+      "links": [],
+      "ids": [],
+      "meta": {},
+      "server_text_chars": 86,
+      "body": "User-Agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: https://code-celeste.com/sitemap.xml\n"
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 200,
+      "final_url": "https://code-celeste.com/sitemap.xml",
+      "seconds": 0.99,
+      "title": "",
+      "description": null,
+      "canonical": [],
+      "robots": null,
+      "h1": [],
+      "links": [],
+      "ids": [],
+      "meta": {},
+      "server_text_chars": 465,
+      "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n<url>\n<loc>https://code-celeste.com</loc>\n</url>\n<url>\n<loc>https://code-celeste.com/works</loc>\n</url>\n<url>\n<loc>https://code-celeste.com/creation-site-web-artisan-reunion</loc>\n</url>\n<url>\n<loc>https://code-celeste.com/application-mobile-reunion</loc>\n</url>\n<url>\n<loc>https://code-celeste.com/works/smart-power-system</loc>\n</url>\n<url>\n<loc>https://code-celeste.com/works/velorun-festival</loc>\n</url>\n<url>\n<loc>https://code-celeste.com/works/budget-copain</loc>\n</url>\n<url>\n<loc>https://code-celeste.com/mentions-legales</loc>\n</url>\n<url>\n<loc>https://code-celeste.com/politique-de-confidentialite</loc>\n</url>\n</urlset>\n"
+    },
+    {
+      "path": "/noel",
+      "status": 200,
+      "final_url": "https://code-celeste.com/noel",
+      "seconds": 0.64,
+      "title": "Règlement du concours de Noël | Code Celeste",
+      "description": "Règlement du jeu-concours Instagram de Noël Code Celeste : un site vitrine complet offert à un pro de La Réunion.",
+      "canonical": [
+        "https://code-celeste.com/noel"
+      ],
+      "robots": null,
+      "h1": [
+        "Règlement du jeu-concours « Concours de Noël Code Celeste — Offre un site web à un pro »"
+      ],
+      "links": [
+        "/",
+        "mailto:maxime@code-celeste.com",
+        "mailto:maxime@code-celeste.com",
+        "mailto:maxime@code-celeste.com",
+        "/creation-site-web-artisan-reunion",
+        "/application-mobile-reunion",
+        "mailto:maxime@code-celeste.com",
+        "/mentions-legales",
+        "/politique-de-confidentialite"
+      ],
+      "ids": [
+        "_R_"
+      ],
+      "meta": {
+        "": "",
+        "viewport": "width=device-width, initial-scale=1",
+        "next-size-adjust": "",
+        "description": "Règlement du jeu-concours Instagram de Noël Code Celeste : un site vitrine complet offert à un pro de La Réunion.",
+        "og:title": "Règlement du concours de Noël | Code Celeste",
+        "og:description": "Règlement du jeu-concours Instagram de Noël Code Celeste : un site vitrine complet offert à un pro de La Réunion.",
+        "og:url": "https://code-celeste.com/noel",
+        "og:site_name": "Code Celeste",
+        "og:locale": "fr_FR",
+        "og:image": "https://code-celeste.com/social/code-celeste-logo-v2.png",
+        "og:image:width": "512",
+        "og:image:height": "512",
+        "og:image:type": "image/png",
+        "og:image:alt": "Logo Code Celeste",
+        "og:type": "website",
+        "twitter:card": "summary",
+        "twitter:title": "Règlement du concours de Noël | Code Celeste",
+        "twitter:description": "Règlement du jeu-concours Instagram de Noël Code Celeste : un site vitrine complet offert à un pro de La Réunion.",
+        "twitter:image": "https://code-celeste.com/social/code-celeste-logo-v2.png",
+        "twitter:image:alt": "Logo Code Celeste"
+      },
+      "server_text_chars": 7156
+    }
+  ],
+  "incoming": {
+    "/": [
+      "/application-mobile-reunion",
+      "/confirmation",
+      "/creation-site-web-artisan-reunion",
+      "/mentions-legales",
+      "/noel",
+      "/politique-de-confidentialite",
+      "/works",
+      "/works/budget-copain",
+      "/works/smart-power-system",
+      "/works/velorun-festival"
+    ],
+    "/works": [
+      "/",
+      "/creation-site-web-artisan-reunion",
+      "/works/budget-copain",
+      "/works/smart-power-system",
+      "/works/velorun-festival"
+    ],
+    "/creation-site-web-artisan-reunion": [
+      "/",
+      "/application-mobile-reunion",
+      "/mentions-legales",
+      "/noel",
+      "/politique-de-confidentialite",
+      "/works",
+      "/works/budget-copain",
+      "/works/smart-power-system",
+      "/works/velorun-festival"
+    ],
+    "/application-mobile-reunion": [
+      "/",
+      "/creation-site-web-artisan-reunion",
+      "/mentions-legales",
+      "/noel",
+      "/politique-de-confidentialite",
+      "/works",
+      "/works/budget-copain",
+      "/works/smart-power-system",
+      "/works/velorun-festival"
+    ],
+    "/works/smart-power-system": [
+      "/",
+      "/works"
+    ],
+    "/works/velorun-festival": [
+      "/works"
+    ],
+    "/works/budget-copain": [
+      "/",
+      "/application-mobile-reunion",
+      "/works"
+    ],
+    "/mentions-legales": [
+      "/",
+      "/ads",
+      "/application-mobile-reunion",
+      "/creation-site-web-artisan-reunion",
+      "/noel",
+      "/politique-de-confidentialite",
+      "/works",
+      "/works/budget-copain",
+      "/works/smart-power-system",
+      "/works/velorun-festival"
+    ],
+    "/politique-de-confidentialite": [
+      "/",
+      "/ads",
+      "/application-mobile-reunion",
+      "/creation-site-web-artisan-reunion",
+      "/mentions-legales",
+      "/noel",
+      "/works"
+    ]
+  },
+  "issues": []
+}

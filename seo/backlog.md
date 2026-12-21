@@ -185,3 +185,15 @@
 4. **« création site internet La Réunion »** : absent des 20 premiers, aucune page ne la vise clairement (l'accueil vise web + applications). À travailler jeudi 24/12 si la page prix n'est pas autorisée.
 5. « développeur web la réunion » : résultats dominés par des offres d'emploi ; proposer de la remplacer au Monthly.
 6. Lundi 21/12 : Weekly (technical, local, geo, hors-site.md), relevé treg si crédit rechargé, URL en 404 vue dans Search Console à identifier. /noel : texte final après le 15/12.
+
+## Actualisation du 21 décembre
+1. **Jeudi 24/12 — « création site web artisan La Réunion » (13e, seule requête en 11-30)**, page /creation-site-web-artisan-reunion :
+   - FAQ : renommer « Quel budget prévoir ? » en « Combien coûte un site vitrine pour artisan à La Réunion ? » et citer l'offre et le lieu dès la première phrase (`faq.ts`, aussi repris par FAQPage et /llms.txt) ;
+   - relire les premiers résultats (reunionwebdesign.com, vistalid.fr, vizion.re/site-internet-artisan-reunion) et ajouter ce qui manque, faits réels seulement ;
+   - liens internes descriptifs depuis l'accueil et les fiches /works.
+2. **« prix site vitrine La Réunion »** (absent du top 30) : alba.re, vizion.re, mediated.fr et soyoo.re ont une page dédiée ou un prix dans le titre. Page à créer si Maxime donne son accord.
+3. **« création site internet La Réunion »** (absent du top 30) : H1 de l'accueil = « Maxime Céleste » ; aucune page générale ne vise la requête.
+4. **SCMOI** : « +20 en 3 mois » contre 20 sur 4 mois dans le graphique (`CaseStudy.tsx`, `data.ts`, `app/ads/page.tsx`). Attendre la réponse de Maxime.
+5. Bas : /ads affiche « 0 » dans le HTML serveur pour ses compteurs animés ; 7 cartes de l'accueil ont un aria-label qui ne reprend pas le texte visible ; fiches /works/* courtes (167 à 190 mots) et PNG source lourds (VeloRunFest 1,15 Mo) ; www redirige en 307 au lieu de 308 (réglage Vercel) ; ajouter Facebook aux `sameAs` après confirmation de l'URL ; /noel toujours indexable.
+6. ~~404 de Search Console~~ : /mois, URL fantôme, rien à corriger.
+7. Prochain Weekly : 28/12.
